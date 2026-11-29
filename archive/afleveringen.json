@@ -1378,5 +1378,44 @@
   ],
   "telegram": true,
   "podcast": false
+ },
+ {
+  "datum": "2026-11-29",
+  "editie": "ochtend",
+  "titel": "Ochtendjournaal zondag 29 november 2026",
+  "bestand": "2026-11-29-ochtend.mp3",
+  "gemaakt": "2026-11-29T06:41:09.269848+01:00",
+  "duur_sec": 610,
+  "bytes": 4879424,
+  "omschrijving": "Spanje stemt, Netanyahu deelt de macht",
+  "onderwerpen": [
+   "Spaanse verkiezingen en Vox",
+   "Netanyahu en Eisenkot, roterend premierschap",
+   "Duitse economie en defensie-uitgaven",
+   "Character.AI-veiling van chatgesprekken",
+   "Europees verbod op nudify-apps",
+   "Google DeepMind en AI-zelfverbetering",
+   "Luchtaanvallen in Myanmar",
+   "Cyberaanval op Brits ministerie DWP",
+   "Puig neemt Parfums de Marly over",
+   "Nieuwe EU-milieuregels auto's",
+   "Spionagevrees bij Noorse munitiefabriek",
+   "Wiet-arrestaties Boedapest"
+  ],
+  "woorden": 1451,
+  "tts_tekens": 9225,
+  "claude_kosten_usd": 0.1134,
+  "feitencheck_aanpassingen": 5,
+  "feeds_met_problemen": [
+   "NOS (tech): geen berichten in de afgelopen 24 uur",
+   "NOS (opmerkelijk): geen berichten in de afgelopen 24 uur",
+   "NU.nl (wetenschap): geen berichten in de afgelopen 24 uur",
+   "RTL Nieuws (algemeen): HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Artl.nl%2Fnieuws+when%3A24h&hl=nl&gl=NL&ceid=NL:nl",
+   "The Guardian (buitenland): HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
+   "The Guardian (tech): HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/technology/rss",
+   "The Guardian (wetenschap): HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/environment/climate-crisis/rss"
+  ],
+  "telegram": true,
+  "podcast": false
  }
 ]
