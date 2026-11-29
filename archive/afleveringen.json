@@ -1417,5 +1417,48 @@
   ],
   "telegram": true,
   "podcast": false
+ },
+ {
+  "datum": "2026-11-29",
+  "editie": "avond",
+  "titel": "Avondjournaal zondag 29 november 2026",
+  "bestand": "2026-11-29-avond.mp3",
+  "gemaakt": "2026-11-29T15:36:03.781691+01:00",
+  "duur_sec": 694,
+  "bytes": 5555889,
+  "omschrijving": "Avondjournaal: Google, techmacht en Spanje stemt",
+  "onderwerpen": [
+   "Wallonië legt Google-datacenter stil",
+   "Macht van techbazen en Nvidia-rel",
+   "Iran en Starlink",
+   "Spaanse verkiezingen",
+   "Zwitsers referendum wapenexport",
+   "Migranten bij Kreta",
+   "Netanyahu en Eisenkot",
+   "Verbod op nudify-apps",
+   "Cyberaanval DWP",
+   "Google DeepMind en AI-cryptografie",
+   "Belastingkloof techmiljardairs",
+   "Humanoïde robots Samsung en China"
+  ],
+  "woorden": 1708,
+  "tts_tekens": 11012,
+  "claude_kosten_usd": 0.1183,
+  "feitencheck_aanpassingen": 6,
+  "feeds_met_problemen": [
+   "NOS (politiek): geen berichten in de afgelopen 12 uur",
+   "NOS (economie): geen berichten in de afgelopen 12 uur",
+   "NOS (opmerkelijk): geen berichten in de afgelopen 12 uur",
+   "NU.nl (wetenschap): geen berichten in de afgelopen 12 uur",
+   "FD (economie): HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Afd.nl+when%3A12h&hl=nl&gl=NL&ceid=NL:nl",
+   "BBC (tech): geen berichten in de afgelopen 12 uur",
+   "The Guardian (buitenland): HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
+   "The Guardian (tech): HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/technology/rss",
+   "The Guardian (wetenschap): HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/environment/climate-crisis/rss",
+   "Computable (tech): geen berichten in de afgelopen 12 uur",
+   "TechCrunch (tech): geen berichten in de afgelopen 12 uur"
+  ],
+  "telegram": true,
+  "podcast": false
  }
 ]
