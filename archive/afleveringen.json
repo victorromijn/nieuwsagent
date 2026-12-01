@@ -1544,5 +1544,44 @@
   ],
   "telegram": true,
   "podcast": false
+ },
+ {
+  "datum": "2026-12-01",
+  "editie": "ochtend",
+  "titel": "Ochtendjournaal dinsdag 1 december 2026",
+  "bestand": "2026-12-01-ochtend.mp3",
+  "gemaakt": "2026-12-01T06:41:02.527617+01:00",
+  "duur_sec": 690,
+  "bytes": 5519946,
+  "omschrijving": "Estse grens dicht, Match Act en AI-veiligheid",
+  "onderwerpen": [
+   "Estland sluit grens met Rusland",
+   "Amerikaanse aanval op drugsboot in Caribische Zee",
+   "Anthropic stelt AI-model uit",
+   "Anthropic en post-quantumencryptie",
+   "Spaanse verkiezingen, rechts wint",
+   "Match Act en ASML",
+   "Dangote-beursgang",
+   "Blankenburgverbinding dicht",
+   "Transavia schrapt banen",
+   "Wolters Kluwer cyberincident",
+   "Meta en EU-boete",
+   "Apple Siri en nieuwsuitgevers",
+   "Inflatie november",
+   "Nvidia-topman Huang voor Congres"
+  ],
+  "woorden": 1610,
+  "tts_tekens": 10537,
+  "claude_kosten_usd": 0.1342,
+  "feitencheck_aanpassingen": 4,
+  "feeds_met_problemen": [
+   "NOS (opmerkelijk): geen berichten in de afgelopen 24 uur",
+   "NU.nl (wetenschap): geen berichten in de afgelopen 24 uur",
+   "The Guardian (buitenland): HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
+   "The Guardian (tech): HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/technology/rss",
+   "The Guardian (wetenschap): HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/environment/climate-crisis/rss"
+  ],
+  "telegram": true,
+  "podcast": false
  }
 ]
