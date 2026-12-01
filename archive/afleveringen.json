@@ -1583,5 +1583,43 @@
   ],
   "telegram": true,
   "podcast": false
+ },
+ {
+  "datum": "2026-12-01",
+  "editie": "avond",
+  "titel": "Avondjournaal dinsdag 1 december 2026",
+  "bestand": "2026-12-01-avond.mp3",
+  "gemaakt": "2026-12-01T17:41:51.921482+01:00",
+  "duur_sec": 596,
+  "bytes": 4768454,
+  "omschrijving": "Avondjournaal: Nvidia, Kyiv en Israëlische coalitie",
+  "onderwerpen": [
+   "Nvidia-topman Huang voor het Congres",
+   "Russische aanval op Kyiv en gedeporteerde Oekraïense kinderen",
+   "Uitbreiding Europese CO2-grensbelasting",
+   "Israëlische aanvallen op kerken en VN-rapport Libanon",
+   "Eisenkot coalitie en Netanyahu",
+   "ASML en Amerikaanse exportwet",
+   "Ford stopt in Keulen",
+   "Eneco klimaatdoel",
+   "Estland sluit grens",
+   "Hema-datalek",
+   "Canada AI-hacks",
+   "Dangote-beursgang",
+   "Inflatie november"
+  ],
+  "woorden": 1377,
+  "tts_tekens": 9036,
+  "claude_kosten_usd": 0.1229,
+  "feitencheck_aanpassingen": 2,
+  "feeds_met_problemen": [
+   "NOS (tech): geen berichten in de afgelopen 12 uur",
+   "NU.nl (wetenschap): geen berichten in de afgelopen 12 uur",
+   "The Guardian (buitenland): HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
+   "The Guardian (tech): HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/technology/rss",
+   "The Guardian (wetenschap): HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/environment/climate-crisis/rss"
+  ],
+  "telegram": true,
+  "podcast": false
  }
 ]
