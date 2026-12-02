@@ -1663,5 +1663,45 @@
   ],
   "telegram": true,
   "podcast": false
+ },
+ {
+  "datum": "2026-12-02",
+  "editie": "avond",
+  "titel": "Avondjournaal woensdag 2 december 2026",
+  "bestand": "2026-12-02-avond.mp3",
+  "gemaakt": "2026-12-02T15:11:32.807393+01:00",
+  "duur_sec": 725,
+  "bytes": 5804576,
+  "omschrijving": "Avondjournaal: Nvidia, Icecat, horecahack en NAVO",
+  "onderwerpen": [
+   "Nvidia-topman Huang verhoord over chipsmokkel naar China",
+   "Icecat daagt OpenAI en eist 155 miljoen euro",
+   "Hack bij horecareserveringssystemen",
+   "EU-marine enteert schaduwvlootschip",
+   "NAVO-ministers over Russische sabotage",
+   "Gasvoorraden en vulplicht",
+   "Dood Warren Buffett",
+   "Philip Morris aangifte IQOS",
+   "Rekenkamer over overheidsregisters",
+   "Schoonmakersstaking NS",
+   "Aanvallen op Oekraïne",
+   "Spoorsabotage Prinsjesdag",
+   "Pensioenfondsen en beurs",
+   "Kiwa, Theon en Dangote"
+  ],
+  "woorden": 1723,
+  "tts_tekens": 11041,
+  "claude_kosten_usd": 0.1381,
+  "feitencheck_aanpassingen": 3,
+  "feeds_met_problemen": [
+   "NOS (opmerkelijk): geen berichten in de afgelopen 12 uur",
+   "NU.nl (wetenschap): geen berichten in de afgelopen 12 uur",
+   "The Guardian (buitenland): HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
+   "The Guardian (tech): HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/technology/rss",
+   "The Guardian (wetenschap): HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/environment/climate-crisis/rss",
+   "Financial Times (economie): HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Aft.com+when%3A12h&hl=en-US&gl=US&ceid=US:en"
+  ],
+  "telegram": true,
+  "podcast": false
  }
 ]
