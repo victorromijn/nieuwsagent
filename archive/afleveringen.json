@@ -1621,5 +1621,47 @@
   ],
   "telegram": true,
   "podcast": false
+ },
+ {
+  "datum": "2026-12-02",
+  "editie": "ochtend",
+  "titel": "Ochtendjournaal woensdag 2 december 2026",
+  "bestand": "2026-12-02-ochtend.mp3",
+  "gemaakt": "2026-12-02T01:28:01.097332+01:00",
+  "duur_sec": 689,
+  "bytes": 5511588,
+  "omschrijving": "Buffett overleden, Ford sluit Keulen, schaduwvloot",
+  "onderwerpen": [
+   "Overlijden van Warren Buffett",
+   "EU-missie entert vermoedelijk schip Russische schaduwvloot",
+   "Jensen Huang in het Amerikaanse Congres",
+   "Ford stopt autoproductie in Keulen",
+   "Hema-klantgegevens gelekt bij hack leverancier",
+   "Nederlands bedrijf eist 155 miljoen van OpenAI",
+   "Eisenkot bijna klaar met regering in Israël",
+   "Canada: AI-gedreven cyberaanval",
+   "Eneco laat klimaatneutraal-doel 2035 los",
+   "Inflatie eurozone en Nederland",
+   "Estland sluit grens met Rusland",
+   "Epstein-dossiers in Amerikaans Congres",
+   "Beursdebuut Dangote-raffinaderij",
+   "Tekort aan stageplekken mbo",
+   "Oranjevrouwen en WK-kwalificatie",
+   "Tienminutensprinter Houten-Utrecht",
+   "Houten Handbal naar kwartfinale beker"
+  ],
+  "woorden": 1666,
+  "tts_tekens": 10525,
+  "claude_kosten_usd": 0.1366,
+  "feitencheck_aanpassingen": 4,
+  "feeds_met_problemen": [
+   "NOS (tech): geen berichten in de afgelopen 24 uur",
+   "NU.nl (wetenschap): geen berichten in de afgelopen 24 uur",
+   "The Guardian (buitenland): HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
+   "The Guardian (tech): HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/technology/rss",
+   "The Guardian (wetenschap): HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/environment/climate-crisis/rss"
+  ],
+  "telegram": true,
+  "podcast": false
  }
 ]
