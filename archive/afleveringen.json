@@ -1742,5 +1742,42 @@
   ],
   "telegram": true,
   "podcast": false
+ },
+ {
+  "datum": "2026-12-03",
+  "editie": "avond",
+  "titel": "Avondjournaal donderdag 3 december 2026",
+  "bestand": "2026-12-03-avond.mp3",
+  "gemaakt": "2026-12-03T17:40:54.336508+01:00",
+  "duur_sec": 804,
+  "bytes": 6433814,
+  "omschrijving": "Avondjournaal: Nvidia, versleuteling en cadeaukaarten",
+  "onderwerpen": [
+   "Nvidia-topman Huang verhoord over chipsmokkel en contacten met mogelijke Chinese spion",
+   "Waarschuwing NSA en techbedrijven over versleuteling; NCSC roept organisaties op",
+   "Hack bij Intersolve legt cadeaukaarten plat",
+   "Air France-KLM wordt Aravel Group",
+   "Ondernemingskamer en Audax (Bruna, The Read Shop)",
+   "Verkeersveiligheidspakket en fatbikeverbod; Strafhof en VS-sancties",
+   "Sterkste El Niño ooit gemeten",
+   "Rechter en dwangsommen IND",
+   "Aikido-financiering",
+   "AI bij sollicitaties",
+   "EU en Meta over deepfake-oplichters",
+   "Amazon en Blue Origin; Safran en Theon"
+  ],
+  "woorden": 1910,
+  "tts_tekens": 12353,
+  "claude_kosten_usd": 0.1573,
+  "feitencheck_aanpassingen": 2,
+  "feeds_met_problemen": [
+   "NOS (opmerkelijk): geen berichten in de afgelopen 12 uur",
+   "The Guardian (buitenland): HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
+   "The Guardian (tech): HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/technology/rss",
+   "The Guardian (wetenschap): HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/environment/climate-crisis/rss",
+   "Emerce (tech): HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Aemerce.nl+when%3A12h&hl=nl&gl=NL&ceid=NL:nl"
+  ],
+  "telegram": true,
+  "podcast": false
  }
 ]
