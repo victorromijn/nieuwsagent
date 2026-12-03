@@ -1703,5 +1703,44 @@
   ],
   "telegram": true,
   "podcast": false
+ },
+ {
+  "datum": "2026-12-03",
+  "editie": "ochtend",
+  "titel": "Ochtendjournaal donderdag 3 december 2026",
+  "bestand": "2026-12-03-ochtend.mp3",
+  "gemaakt": "2026-12-03T06:40:19.114895+01:00",
+  "duur_sec": 691,
+  "bytes": 5531651,
+  "omschrijving": "Ochtendjournaal: schaduwvloot, Icecat en hack",
+  "onderwerpen": [
+   "EU-marine enteert schaduwvlootschip",
+   "Icecat eist 155 miljoen van OpenAI",
+   "Hack bij Formitable",
+   "Aangifte tegen Philip Morris",
+   "Nvidia-jurist spreekt Huang tegen",
+   "Rekenkamer over overheidsregisters",
+   "Russische aanvallen op Oekraïne",
+   "Overlijden Warren Buffett",
+   "KLM stopt met Belgrado",
+   "Gasvoorraden",
+   "Eisenkot en Israëlische coalitie",
+   "Staking schoonmakers NS",
+   "VVD-lijsttrekkersverkiezing",
+   "Noodfonds Energie Houten"
+  ],
+  "woorden": 1651,
+  "tts_tekens": 10685,
+  "claude_kosten_usd": 0.1302,
+  "feitencheck_aanpassingen": 3,
+  "feeds_met_problemen": [
+   "NOS (opmerkelijk): geen berichten in de afgelopen 24 uur",
+   "NU.nl (wetenschap): geen berichten in de afgelopen 24 uur",
+   "The Guardian (buitenland): HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
+   "The Guardian (tech): HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/technology/rss",
+   "The Guardian (wetenschap): HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/environment/climate-crisis/rss"
+  ],
+  "telegram": true,
+  "podcast": false
  }
 ]
