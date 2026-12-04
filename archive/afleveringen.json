@@ -1779,5 +1779,43 @@
   ],
   "telegram": true,
   "podcast": false
+ },
+ {
+  "datum": "2026-12-04",
+  "editie": "ochtend",
+  "titel": "Ochtendjournaal vrijdag 4 december 2026",
+  "bestand": "2026-12-04-ochtend.mp3",
+  "gemaakt": "2026-12-04T06:40:58.879499+01:00",
+  "duur_sec": 808,
+  "bytes": 6468714,
+  "omschrijving": "Huang onder vuur, versleuteling en nieuwe naam KLM",
+  "onderwerpen": [
+   "Senaatsverhoor Nvidia-topman Huang over chipsmokkel en affaire",
+   "NSA en Big Tech waarschuwen voor versleuteling; bitcoin zakt",
+   "Air France-KLM wordt Aravel Group; KLM stopt op Belgrado",
+   "González keert terug naar Venezuela",
+   "Russische aanvallen op Kyiv, winkelcentrum geraakt",
+   "Hack bij Intersolve legt cadeaukaarten plat",
+   "Sterkste El Niño ooit gemeten",
+   "Lando Norris laatste race met nummer 1",
+   "Erasmus MC stopt ontslagprocedure klokkenluider",
+   "Kabinet plan verkeersveiligheid",
+   "Audax en Bruna, topman vertrekt",
+   "Geen boetes schijnzelfstandigheid tot nieuwe wet",
+   "ASML schrapt 441 banen",
+   "EU tegen Meta over scam-advertenties"
+  ],
+  "woorden": 1975,
+  "tts_tekens": 12748,
+  "claude_kosten_usd": 0.1604,
+  "feitencheck_aanpassingen": 6,
+  "feeds_met_problemen": [
+   "NOS (opmerkelijk): geen berichten in de afgelopen 24 uur",
+   "The Guardian (buitenland): HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
+   "The Guardian (tech): HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/technology/rss",
+   "The Guardian (wetenschap): HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/environment/climate-crisis/rss"
+  ],
+  "telegram": true,
+  "podcast": false
  }
 ]
