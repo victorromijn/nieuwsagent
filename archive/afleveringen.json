@@ -1817,5 +1817,42 @@
   ],
   "telegram": true,
   "podcast": false
+ },
+ {
+  "datum": "2026-12-05",
+  "editie": "ochtend",
+  "titel": "Ochtendjournaal zaterdag 5 december 2026",
+  "bestand": "2026-12-05-ochtend.mp3",
+  "gemaakt": "2026-12-05T00:35:59.398992+01:00",
+  "duur_sec": 703,
+  "bytes": 5624437,
+  "omschrijving": "Nvidia onder druk, hack VS en bitcoin",
+  "onderwerpen": [
+   "Nvidia stelt cijfers uit door bestuursonderzoek, Trump steunt Huang",
+   "Chinese hackers gebruiken AI voor aanvallen op Amerikaanse overheidssystemen",
+   "Bitcoin onder 50.000 dollar door angst voor AI en encryptie",
+   "Amerikaanse banen dalen onverwacht, Fed-renteverhoging verwacht",
+   "Lagarde wordt voorzitter World Economic Forum",
+   "Russische aanvallen op Kyiv en explosie in Sarov",
+   "González terug in Venezuela",
+   "Migrantenboot gezonken voor Tunesië",
+   "Intersolve-hack legt cadeaukaarten plat",
+   "Bolton veroordeeld tot zes maanden cel",
+   "Recordaantal miljardairs, YouTube en AI-muziek, ECB en AI-cyberdreiging"
+  ],
+  "woorden": 1721,
+  "tts_tekens": 10882,
+  "claude_kosten_usd": 0.1327,
+  "feitencheck_aanpassingen": 7,
+  "feeds_met_problemen": [
+   "NOS (tech): geen berichten in de afgelopen 24 uur",
+   "NOS (opmerkelijk): geen berichten in de afgelopen 24 uur",
+   "NU.nl (tech): geen berichten in de afgelopen 24 uur",
+   "The Guardian (buitenland): HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
+   "The Guardian (tech): HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/technology/rss",
+   "The Guardian (wetenschap): HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/environment/climate-crisis/rss"
+  ],
+  "telegram": true,
+  "podcast": false
  }
 ]
