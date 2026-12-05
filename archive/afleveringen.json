@@ -1854,5 +1854,49 @@
   ],
   "telegram": true,
   "podcast": false
+ },
+ {
+  "datum": "2026-12-05",
+  "editie": "avond",
+  "titel": "Avondjournaal zaterdag 5 december 2026",
+  "bestand": "2026-12-05-avond.mp3",
+  "gemaakt": "2026-12-05T15:45:04.708343+01:00",
+  "duur_sec": 658,
+  "bytes": 5265826,
+  "omschrijving": "Avondjournaal: Kyiv, Reko Diq, Hormuz en bitcoin",
+  "onderwerpen": [
+   "Russische ballistische aanvallen op Kyiv en Patriot-verzoek Zelensky",
+   "Lokaal bestand bij kerncentrale Zaporizja",
+   "Aanval en gijzelingen bij Reko Diq-mijn in Pakistan",
+   "Amerikaanse F-16 neergestort bij Straat van Hormuz",
+   "Bitcoin daalt op zorgen over AI en encryptie, Binance-programma",
+   "NS compenseert niet voor vieze treinen",
+   "YouTube schrapt inkomsten voor AI-muziek",
+   "Mike Waltz perschef Witte Huis",
+   "Intersolve-cadeaukaarten na cyberaanval",
+   "Nvidia-topman Huang en uitgestelde cijfers",
+   "Chinese hackers met AI bij Amerikaanse overheid",
+   "Google en Mozilla en cryptografische standaard",
+   "TSMC investeert 100 miljard dollar extra in VS",
+   "Stroomprijs verdrievoudigd",
+   "Colt MRR standaardwapen krijgsmacht"
+  ],
+  "woorden": 1568,
+  "tts_tekens": 10210,
+  "claude_kosten_usd": 0.1178,
+  "feitencheck_aanpassingen": 4,
+  "feeds_met_problemen": [
+   "NOS (politiek): geen berichten in de afgelopen 12 uur",
+   "NOS (economie): geen berichten in de afgelopen 12 uur",
+   "NOS (tech): geen berichten in de afgelopen 12 uur",
+   "NU.nl (wetenschap): geen berichten in de afgelopen 12 uur",
+   "The Guardian (buitenland): HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
+   "The Guardian (tech): HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/technology/rss",
+   "The Guardian (wetenschap): HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/environment/climate-crisis/rss",
+   "Computable (tech): geen berichten in de afgelopen 12 uur",
+   "TechCrunch (tech): geen berichten in de afgelopen 12 uur"
+  ],
+  "telegram": true,
+  "podcast": false
  }
 ]
