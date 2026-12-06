@@ -1937,5 +1937,51 @@
   ],
   "telegram": true,
   "podcast": false
+ },
+ {
+  "datum": "2026-12-06",
+  "editie": "avond",
+  "titel": "Avondjournaal zondag 6 december 2026",
+  "bestand": "2026-12-06-avond.mp3",
+  "gemaakt": "2026-12-06T15:43:55.301353+01:00",
+  "duur_sec": 633,
+  "bytes": 5067921,
+  "omschrijving": "Avondjournaal: Nigeria, Hamas-leider, AI-risico's",
+  "onderwerpen": [
+   "Geweld in centraal Nigeria",
+   "Israël doodt Hamas-leider Sabih",
+   "Russische aanvallen en Oekraïense successen aan het front",
+   "Britse discussie over AI-regulering en risico's",
+   "OpenAI en Anthropic en betere versleuteling",
+   "Meta verwijdert accounts in Australië",
+   "Mercedes-Benz en langer werken",
+   "Aanval op Pakistaanse mijn",
+   "Iran, F-16 en rijbewijzen voor vrouwen",
+   "Schumer stopt in 2028",
+   "Britten vrij na 18 jaar in Dubai",
+   "Poetin en vredesgesprekken volgens CIA",
+   "Bolsonaro terug in huisarrest"
+  ],
+  "woorden": 1485,
+  "tts_tekens": 9743,
+  "claude_kosten_usd": 0.118,
+  "feitencheck_aanpassingen": 3,
+  "feeds_met_problemen": [
+   "NOS (politiek): geen berichten in de afgelopen 12 uur",
+   "NOS (economie): geen berichten in de afgelopen 12 uur",
+   "NOS (tech): geen berichten in de afgelopen 12 uur",
+   "NOS (opmerkelijk): geen berichten in de afgelopen 12 uur",
+   "NU.nl (tech): geen berichten in de afgelopen 12 uur",
+   "NU.nl (wetenschap): geen berichten in de afgelopen 12 uur",
+   "The Guardian (buitenland): HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
+   "The Guardian (tech): HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/technology/rss",
+   "The Guardian (wetenschap): HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/environment/climate-crisis/rss",
+   "New York Times (tech): geen berichten in de afgelopen 12 uur",
+   "Emerce (tech): geen berichten in de afgelopen 12 uur",
+   "Computable (tech): geen berichten in de afgelopen 12 uur",
+   "TechCrunch (tech): geen berichten in de afgelopen 12 uur"
+  ],
+  "telegram": true,
+  "podcast": false
  }
 ]
