@@ -1898,5 +1898,44 @@
   ],
   "telegram": true,
   "podcast": false
+ },
+ {
+  "datum": "2026-12-06",
+  "editie": "ochtend",
+  "titel": "Ochtendjournaal zondag 6 december 2026",
+  "bestand": "2026-12-06-ochtend.mp3",
+  "gemaakt": "2026-12-06T06:40:56.674878+01:00",
+  "duur_sec": 690,
+  "bytes": 5521199,
+  "omschrijving": "Ochtendjournaal: Kyiv, Hormuz en AI-waarschuwingen",
+  "onderwerpen": [
+   "Russische ballistische aanvallen op Kyiv en Kaniv",
+   "Gijzeling in Reko Diq-kopermijn in Pakistan",
+   "MI6-waarschuwing voor AI en cyberverstoringen",
+   "OpenAI en Anthropic vinden zwakke plekken in encryptie",
+   "Neergehaalde F-16 bij Straat van Hormuz",
+   "YouTube en AI-muziek",
+   "Bolsonaro uit ziekenhuis",
+   "Kort: Zaporizja, Chinese hackers, Bitcoin, Nvidia-verhoor, Japan, Waltz, BBC-licentie",
+   "Regionaal: Houten apotheek, kookadvies Zeeuws-Vlaanderen, vluchtelingen Breskens"
+  ],
+  "woorden": 1610,
+  "tts_tekens": 10726,
+  "claude_kosten_usd": 0.1295,
+  "feitencheck_aanpassingen": 1,
+  "feeds_met_problemen": [
+   "NOS (politiek): geen berichten in de afgelopen 24 uur",
+   "NOS (economie): geen berichten in de afgelopen 24 uur",
+   "NOS (tech): geen berichten in de afgelopen 24 uur",
+   "NU.nl (wetenschap): geen berichten in de afgelopen 24 uur",
+   "Reuters (buitenland): HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Areuters.com+when%3A24h&hl=en-US&gl=US&ceid=US:en",
+   "The Guardian (buitenland): HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
+   "The Guardian (tech): HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/technology/rss",
+   "The Guardian (wetenschap): HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/environment/climate-crisis/rss",
+   "Emerce (tech): geen berichten in de afgelopen 24 uur",
+   "Computable (tech): geen berichten in de afgelopen 24 uur"
+  ],
+  "telegram": true,
+  "podcast": false
  }
 ]
