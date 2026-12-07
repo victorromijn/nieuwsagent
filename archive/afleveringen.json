@@ -1983,5 +1983,52 @@
   ],
   "telegram": true,
   "podcast": false
+ },
+ {
+  "datum": "2026-12-07",
+  "editie": "ochtend",
+  "titel": "Ochtendjournaal maandag 7 december 2026",
+  "bestand": "2026-12-07-ochtend.mp3",
+  "gemaakt": "2026-12-07T06:40:57.403692+01:00",
+  "duur_sec": 700,
+  "bytes": 5603120,
+  "omschrijving": "Waterstofbrand Maasvlakte en kabinet-Eisenkot",
+  "onderwerpen": [
+   "Waterstofbrand Maasvlakte",
+   "Minderheidskabinet Eisenkot in Israël",
+   "Meta verwijdert accounts Australische kinderen",
+   "Cyberaanval Intersolve",
+   "Recordomzet wapenfabrikanten",
+   "Mercedes-Benz extra werkuren",
+   "Tweede Kamer en wet op politieke partijen",
+   "Wall Street 23-uurshandel",
+   "Fed en Trump",
+   "Schumer stopt in 2028",
+   "Iraanse vrouwen en motorrijbewijs",
+   "Pakistan en India mijnaanslag",
+   "Oorlog in Oekraïne"
+  ],
+  "woorden": 1695,
+  "tts_tekens": 10804,
+  "claude_kosten_usd": 0.1261,
+  "feitencheck_aanpassingen": 3,
+  "feeds_met_problemen": [
+   "NOS (economie): geen berichten in de afgelopen 24 uur",
+   "NOS (tech): geen berichten in de afgelopen 24 uur",
+   "NOS (opmerkelijk): geen berichten in de afgelopen 24 uur",
+   "NU.nl (tech): geen berichten in de afgelopen 24 uur",
+   "NU.nl (wetenschap): geen berichten in de afgelopen 24 uur",
+   "BNR (economie): HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Abnr.nl+when%3A24h&hl=nl&gl=NL&ceid=NL:nl",
+   "Reuters (buitenland): HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Areuters.com+when%3A24h&hl=en-US&gl=US&ceid=US:en",
+   "The Guardian (buitenland): HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
+   "The Guardian (tech): HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/technology/rss",
+   "The Guardian (wetenschap): HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/environment/climate-crisis/rss",
+   "The Economist (economie): HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Aeconomist.com+when%3A24h&hl=en-US&gl=US&ceid=US:en",
+   "Frankwatching (tech): HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Afrankwatching.com+when%3A24h&hl=nl&gl=NL&ceid=NL:nl",
+   "Computable (tech): HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Acomputable.nl+when%3A24h&hl=nl&gl=NL&ceid=NL:nl",
+   "Lokaal Houten (regionaal): HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Houten+when%3A24h&hl=nl&gl=NL&ceid=NL:nl"
+  ],
+  "telegram": true,
+  "podcast": false
  }
 ]
