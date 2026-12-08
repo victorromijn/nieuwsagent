@@ -2121,5 +2121,44 @@
   ],
   "telegram": true,
   "podcast": false
+ },
+ {
+  "datum": "2026-12-08",
+  "editie": "avond",
+  "titel": "Avondjournaal dinsdag 8 december 2026",
+  "bestand": "2026-12-08-avond.mp3",
+  "gemaakt": "2026-12-08T17:49:04.570191+01:00",
+  "duur_sec": 725,
+  "bytes": 5799141,
+  "omschrijving": "Avondjournaal: AfD-premier, kerncentrale Terneuzen, cloudregels",
+  "onderwerpen": [
+   "AfD-premier in Saksen-Anhalt",
+   "Kerncentrale in Terneuzen",
+   "VS-dreiging troepen en Oekraïne-steun",
+   "Nvidia en Megaspeed aanklacht",
+   "EU-cloudregels voor Amazon en Microsoft",
+   "Cyberincidenten Intersolve en Australië",
+   "Britse socialemediaban",
+   "Frankrijk extra kernreactoren",
+   "Ocasio-Cortez Senaat",
+   "Eerste Kamer: OM en personeelskorting",
+   "Digitale euro en afhankelijkheid van China",
+   "Akkoord Pro/Volt klimaatbegroting",
+   "Luchtvaart en kerosine",
+   "Schaeffler banenverlies",
+   "Microsoft en AI-veiligheidstests"
+  ],
+  "woorden": 1721,
+  "tts_tekens": 11233,
+  "claude_kosten_usd": 0.1272,
+  "feitencheck_aanpassingen": 6,
+  "feeds_met_problemen": [
+   "NU.nl (wetenschap): geen berichten in de afgelopen 12 uur",
+   "The Guardian (buitenland): HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
+   "The Guardian (tech): HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/technology/rss",
+   "The Guardian (wetenschap): HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/environment/climate-crisis/rss"
+  ],
+  "telegram": true,
+  "podcast": false
  }
 ]
