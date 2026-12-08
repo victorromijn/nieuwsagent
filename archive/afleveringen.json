@@ -2084,5 +2084,42 @@
   ],
   "telegram": true,
   "podcast": false
+ },
+ {
+  "datum": "2026-12-08",
+  "editie": "ochtend",
+  "titel": "Ochtendjournaal dinsdag 8 december 2026",
+  "bestand": "2026-12-08-ochtend.mp3",
+  "gemaakt": "2026-12-08T06:29:15.391468+01:00",
+  "duur_sec": 763,
+  "bytes": 6105925,
+  "omschrijving": "Ochtendjournaal: Saksen-Anhalt, Trump en Nvidia",
+  "onderwerpen": [
+   "Saksen-Anhalt kiest premier en AfD-verbod",
+   "Trump dreigt met troepenterugtrekking en stop Oekraïne-steun",
+   "Tesla en SpaceX stoppen fusiegesprekken, Nvidia-uitstel",
+   "Nederland doneert 350 miljoen aan Oekraïne via PURL",
+   "Recordomzet wapenindustrie en AI",
+   "Social-mediaverbod onder 16 in het VK",
+   "Waterstofbrand Maasvlakte",
+   "China handelsoverschot",
+   "Phishingmeldingen vier keer hoger",
+   "AI-richtlijnen op scholen",
+   "Hack State Department en DoorDash-datalek",
+   "EU-fusieregels, Verizon-Fidium, AI-agents consortium"
+  ],
+  "woorden": 1764,
+  "tts_tekens": 11474,
+  "claude_kosten_usd": 0.1417,
+  "feitencheck_aanpassingen": 4,
+  "feeds_met_problemen": [
+   "NOS (tech): geen berichten in de afgelopen 24 uur",
+   "NU.nl (wetenschap): geen berichten in de afgelopen 24 uur",
+   "The Guardian (buitenland): HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
+   "The Guardian (tech): HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/technology/rss",
+   "The Guardian (wetenschap): HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/environment/climate-crisis/rss"
+  ],
+  "telegram": true,
+  "podcast": false
  }
 ]
