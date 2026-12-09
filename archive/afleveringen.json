@@ -2160,5 +2160,43 @@
   ],
   "telegram": true,
   "podcast": false
+ },
+ {
+  "datum": "2026-12-09",
+  "editie": "ochtend",
+  "titel": "Ochtendjournaal woensdag 9 december 2026",
+  "bestand": "2026-12-09-ochtend.mp3",
+  "gemaakt": "2026-12-09T03:12:18.270982+01:00",
+  "duur_sec": 804,
+  "bytes": 6434651,
+  "omschrijving": "AI-risico's, AfD-premier en kerncentrale Terneuzen",
+  "onderwerpen": [
+   "Anthropic verbiedt Claude-gebruik voor kraken van encryptie",
+   "Microsoft-president Smith pleit voor strengere AI-controle",
+   "Megaspeed-topman aangeklaagd voor doorsluizen Nvidia-chips",
+   "Europese Commissie legt Amazon en Microsoft cloudregels op",
+   "AfD levert premier in Saksen-Anhalt",
+   "Kabinet kiest Terneuzen voor kerncentrale",
+   "VS-troepenreductie in Europa bij begrotingsimpasse",
+   "Lululemon schrapt schoenen",
+   "Frankrijk bouwt acht extra kernreactoren",
+   "Schaeffler en Audi schrappen banen",
+   "Hackers eisen losgeld van Nestlé",
+   "Ontslagen kledingarbeiders in Bangladesh",
+   "Sluiting ambassades uitgesteld",
+   "Stille tocht in Houten",
+   "Houten en statushouders"
+  ],
+  "woorden": 1926,
+  "tts_tekens": 12684,
+  "claude_kosten_usd": 0.1514,
+  "feitencheck_aanpassingen": 3,
+  "feeds_met_problemen": [
+   "The Guardian (buitenland): HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
+   "The Guardian (tech): HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/technology/rss",
+   "The Guardian (wetenschap): HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/environment/climate-crisis/rss"
+  ],
+  "telegram": true,
+  "podcast": false
  }
 ]
