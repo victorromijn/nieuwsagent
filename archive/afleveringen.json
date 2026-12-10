@@ -2238,5 +2238,45 @@
   ],
   "telegram": true,
   "podcast": false
+ },
+ {
+  "datum": "2026-12-10",
+  "editie": "ochtend",
+  "titel": "Ochtendjournaal donderdag 10 december 2026",
+  "bestand": "2026-12-10-ochtend.mp3",
+  "gemaakt": "2026-12-10T06:40:47.654101+01:00",
+  "duur_sec": 824,
+  "bytes": 6592851,
+  "omschrijving": "Fed verhoogt rente, Nvidia onder druk, ASML-zorgen",
+  "onderwerpen": [
+   "Fed verhoogt rente tegen wens van Trump in",
+   "Nvidia verlaagt salaris Huang en waarschuwt voor boetes",
+   "Match Act en gevolgen voor ASML",
+   "EU-handelsinstrumenten tegen afhankelijkheid van China",
+   "Israël stemt over regering-Eisenkot",
+   "Samsung koopt Modexus voor 14,5 miljard dollar",
+   "AI-aanvallen op Amerikaanse werkloosheidssystemen en Anthropic-maatregelen",
+   "Spotify schrapt banen en sluit Nederlands kantoor",
+   "Meta verliest zaak over gerichte reclames",
+   "Stichting Lira klaagt Meta aan over AI-training",
+   "Bol en ACM over duidelijkere prijzen",
+   "Hack bij Tommy Booking",
+   "Meer dak- en thuislozen dan gedacht",
+   "Vergrijzing en vrijkomende koopwoningen",
+   "Recordwarme november wereldwijd",
+   "Duitse donorwet"
+  ],
+  "woorden": 1988,
+  "tts_tekens": 12779,
+  "claude_kosten_usd": 0.1978,
+  "feitencheck_aanpassingen": 3,
+  "feeds_met_problemen": [
+   "NOS (opmerkelijk): geen berichten in de afgelopen 24 uur",
+   "The Guardian (buitenland): HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
+   "The Guardian (tech): HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/technology/rss",
+   "The Guardian (wetenschap): HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/environment/climate-crisis/rss"
+  ],
+  "telegram": true,
+  "podcast": false
  }
 ]
