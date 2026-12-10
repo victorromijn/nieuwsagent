@@ -2278,5 +2278,44 @@
   ],
   "telegram": true,
   "podcast": false
+ },
+ {
+  "datum": "2026-12-10",
+  "editie": "avond",
+  "titel": "Avondjournaal donderdag 10 december 2026",
+  "bestand": "2026-12-10-avond.mp3",
+  "gemaakt": "2026-12-10T17:40:56.629271+01:00",
+  "duur_sec": 659,
+  "bytes": 5273770,
+  "omschrijving": "Avondjournaal: begrotingen, sabotage en digitale euro",
+  "onderwerpen": [
+   "Tweede Kamer stemt in met begrotingen 2027",
+   "Waterstoflek Maasvlakte, mogelijk sabotage",
+   "Stemming Israëlisch parlement over regering-Eisenkot",
+   "Amerikaanse inflatie en renteverhoging Fed",
+   "Digitale euro en acceptatieplicht contant geld",
+   "EU-registratieplicht voor online verkochte producten",
+   "Suikerbelasting vanaf 2030",
+   "Nvidia en Huang",
+   "Meta verliest EU-dataprocedure",
+   "Hack bij Nestlé",
+   "Instinct en Meta Edits",
+   "Gatwick tweede landingsbaan",
+   "LiveWire failliet"
+  ],
+  "woorden": 1580,
+  "tts_tekens": 10152,
+  "claude_kosten_usd": 0.1147,
+  "feitencheck_aanpassingen": 9,
+  "feeds_met_problemen": [
+   "NOS (opmerkelijk): geen berichten in de afgelopen 12 uur",
+   "NU.nl (tech): geen berichten in de afgelopen 12 uur",
+   "NU.nl (wetenschap): geen berichten in de afgelopen 12 uur",
+   "The Guardian (buitenland): HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
+   "The Guardian (tech): HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/technology/rss",
+   "The Guardian (wetenschap): HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/environment/climate-crisis/rss"
+  ],
+  "telegram": true,
+  "podcast": false
  }
 ]
