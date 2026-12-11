@@ -2357,5 +2357,46 @@
   ],
   "telegram": true,
   "podcast": false
+ },
+ {
+  "datum": "2026-12-11",
+  "editie": "avond",
+  "titel": "Avondjournaal vrijdag 11 december 2026",
+  "bestand": "2026-12-11-avond.mp3",
+  "gemaakt": "2026-12-11T17:41:07.875669+01:00",
+  "duur_sec": 775,
+  "bytes": 6198084,
+  "omschrijving": "Avondjournaal: kerncentrales Zeeland, ASML en datalekken",
+  "onderwerpen": [
+   "Kabinet kiest Terneuzen voor twee kerncentrales, omwonenden naar de rechter",
+   "480 miljoen euro voor 55.000 woningen, nieuwe huurregels",
+   "Autobom in Kyiv en busaanval in Zaporizja",
+   "Match Act en ASML",
+   "Paspoortgegevens gelekt door hack in zes landen",
+   "Datalek bij hotels via Lighthouse",
+   "Dario Amodei Persoon van het Jaar",
+   "Energiecontracten",
+   "Jetten en Musks datacentersatellieten",
+   "Wennink en het welvaartsrapport",
+   "Nvidia monitort klanten",
+   "Microsoft-lek",
+   "Canada eigen inlichtingendienst",
+   "Lecornu overleeft moties van wantrouwen",
+   "VK straft Eritrea met visumverbod"
+  ],
+  "woorden": 1837,
+  "tts_tekens": 12129,
+  "claude_kosten_usd": 0.1563,
+  "feitencheck_aanpassingen": 6,
+  "feeds_met_problemen": [
+   "NOS (opmerkelijk): geen berichten in de afgelopen 12 uur",
+   "AP (buitenland): HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Aapnews.com+when%3A12h&hl=en-US&gl=US&ceid=US:en",
+   "The Guardian (buitenland): HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
+   "The Guardian (tech): HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/technology/rss",
+   "The Guardian (wetenschap): HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/environment/climate-crisis/rss",
+   "Computable (tech): HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Acomputable.nl+when%3A12h&hl=nl&gl=NL&ceid=NL:nl"
+  ],
+  "telegram": true,
+  "podcast": false
  }
 ]
