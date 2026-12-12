@@ -2398,5 +2398,41 @@
   ],
   "telegram": true,
   "podcast": false
+ },
+ {
+  "datum": "2026-12-12",
+  "editie": "ochtend",
+  "titel": "Ochtendjournaal zaterdag 12 december 2026",
+  "bestand": "2026-12-12-ochtend.mp3",
+  "gemaakt": "2026-12-12T06:40:48.022534+01:00",
+  "duur_sec": 563,
+  "bytes": 4505980,
+  "omschrijving": "Ochtendjournaal: gevechtspauzes en noodbegroting",
+  "onderwerpen": [
+   "Gevechtspauzes Oekraïne rond Kerst en Nieuwjaar",
+   "Amerikaanse noodbegroting en shutdown afgewend",
+   "Aanvallen in Kyiv en Zaporizja",
+   "Datalekken bij luchtvaartmaatschappijen",
+   "OpenAI in China en Nvidia-verhuur",
+   "Olieprijs en beurzen",
+   "Digitale euro en AI-achterstand Europa",
+   "Aanslag moskee Milwaukee",
+   "Match Act en ASML",
+   "Paspoortlek VIP's",
+   "Maryland noodtoestand cyberaanvallen en Ziggo",
+   "Netflix WK-rechten",
+   "Energiecontracten"
+  ],
+  "woorden": 1365,
+  "tts_tekens": 8724,
+  "claude_kosten_usd": 0.1038,
+  "feitencheck_aanpassingen": 3,
+  "feeds_met_problemen": [
+   "The Guardian (buitenland): HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
+   "The Guardian (tech): HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/technology/rss",
+   "The Guardian (wetenschap): HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/environment/climate-crisis/rss"
+  ],
+  "telegram": true,
+  "podcast": false
  }
 ]
