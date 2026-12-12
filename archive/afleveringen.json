@@ -2434,5 +2434,47 @@
   ],
   "telegram": true,
   "podcast": false
+ },
+ {
+  "datum": "2026-12-12",
+  "editie": "avond",
+  "titel": "Avondjournaal zaterdag 12 december 2026",
+  "bestand": "2026-12-12-avond.mp3",
+  "gemaakt": "2026-12-12T17:41:00.138633+01:00",
+  "duur_sec": 694,
+  "bytes": 5551084,
+  "omschrijving": "Avondjournaal: Servië, België, Congres en datalekken",
+  "onderwerpen": [
+   "Explosies in Servische munitiefabriek Baric",
+   "Val van de Belgische regering",
+   "Amerikaans noodbudget en Copyright Office",
+   "Datalekken bij luchtvaartmaatschappijen",
+   "Aanslag op moskee in Milwaukee",
+   "Terugkeer van Puigdemont",
+   "China-export en Europese heffingen",
+   "OpenAI beursgang",
+   "Nvidia verhuurt chips",
+   "India SIM-binding",
+   "AI en wiskunde",
+   "Gratis AI-tool en cybersecurity",
+   "AI-datacenters in Texas",
+   "Gripen en Russische Su-34-piloten"
+  ],
+  "woorden": 1685,
+  "tts_tekens": 10881,
+  "claude_kosten_usd": 0.1301,
+  "feitencheck_aanpassingen": 5,
+  "feeds_met_problemen": [
+   "NOS (politiek): geen berichten in de afgelopen 12 uur",
+   "NOS (tech): geen berichten in de afgelopen 12 uur",
+   "NU.nl (wetenschap): geen berichten in de afgelopen 12 uur",
+   "The Guardian (buitenland): HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
+   "The Guardian (tech): HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/technology/rss",
+   "The Guardian (wetenschap): HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/environment/climate-crisis/rss",
+   "Emerce (tech): geen berichten in de afgelopen 12 uur",
+   "Computable (tech): geen berichten in de afgelopen 12 uur"
+  ],
+  "telegram": true,
+  "podcast": false
  }
 ]
