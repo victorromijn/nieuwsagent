@@ -2518,5 +2518,49 @@
   ],
   "telegram": true,
   "podcast": false
+ },
+ {
+  "datum": "2026-12-13",
+  "editie": "avond",
+  "titel": "Avondjournaal zondag 13 december 2026",
+  "bestand": "2026-12-13-avond.mp3",
+  "gemaakt": "2026-12-13T17:40:54.600375+01:00",
+  "duur_sec": 643,
+  "bytes": 5146289,
+  "omschrijving": "Servische ramp, Israëlisch onderzoek en G20",
+  "onderwerpen": [
+   "Explosie munitiefabriek Prva Iskra in Servië",
+   "Israëlische staatscommissie over 7 oktober",
+   "Handelsdeal Canada en India, whiskyruzie",
+   "Nvidia-zaak en Europa, VS en China",
+   "Val van de Belgische regering",
+   "Recordschulden wereldwijd",
+   "Containerschip Ambition vrijgetrokken",
+   "Sabotage spoorlijn Coevorden-Bad Bentheim",
+   "Poetin online bij G20, Zelensky niet uitgenodigd",
+   "Jeugdzorgtekort gemeenten",
+   "Uitslagen Amerikaanse tussentijdse verkiezingen",
+   "Strengere funderingsregels hypotheek en digitale wallet",
+   "Protest in Japan over troonopvolging",
+   "Overlijden Lee Majors"
+  ],
+  "woorden": 1536,
+  "tts_tekens": 9671,
+  "claude_kosten_usd": 0.1464,
+  "feitencheck_aanpassingen": 8,
+  "feeds_met_problemen": [
+   "NOS (economie): geen berichten in de afgelopen 12 uur",
+   "NOS (tech): geen berichten in de afgelopen 12 uur",
+   "NOS (opmerkelijk): geen berichten in de afgelopen 12 uur",
+   "NU.nl (tech): geen berichten in de afgelopen 12 uur",
+   "BBC (tech): geen berichten in de afgelopen 12 uur",
+   "The Guardian (buitenland): HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
+   "The Guardian (tech): HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/technology/rss",
+   "The Guardian (wetenschap): HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/environment/climate-crisis/rss",
+   "Computable (tech): geen berichten in de afgelopen 12 uur",
+   "RTV Utrecht (regionaal): HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Artvutrecht.nl+when%3A12h&hl=nl&gl=NL&ceid=NL:nl"
+  ],
+  "telegram": true,
+  "podcast": false
  }
 ]
