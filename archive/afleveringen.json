@@ -2562,5 +2562,44 @@
   ],
   "telegram": true,
   "podcast": false
+ },
+ {
+  "datum": "2026-12-14",
+  "editie": "ochtend",
+  "titel": "Ochtendjournaal maandag 14 december 2026",
+  "bestand": "2026-12-14-ochtend.mp3",
+  "gemaakt": "2026-12-14T06:40:50.132659+01:00",
+  "duur_sec": 735,
+  "bytes": 5883363,
+  "omschrijving": "Aardbeving China, G20 in Miami, BP verlaat Noordzee",
+  "onderwerpen": [
+   "Aardbeving in noordwesten China, dodental 61",
+   "Overlijden oud-premier Paul Martin van Canada",
+   "G20-top Miami, Xi waarschuwt EU",
+   "Twijfel over AI-handel in Azië",
+   "BP verkoopt Noordzee-activiteiten aan Serica",
+   "Cyberaanval kost Woolworths bijna 110 miljoen euro",
+   "Belgische regering gevallen",
+   "Mijnexplosie in India",
+   "Servië verscherpt beveiliging na fabrieksexplosie",
+   "Eisenkot kondigt onderzoek 7 oktober aan",
+   "Sabotageverdenking spoor Coevorden-Bad Bentheim",
+   "Gemeenten eisen 4 miljard voor jeugdzorg",
+   "China op Zhuhai Airshow"
+  ],
+  "woorden": 1832,
+  "tts_tekens": 11421,
+  "claude_kosten_usd": 0.132,
+  "feitencheck_aanpassingen": 9,
+  "feeds_met_problemen": [
+   "NOS (tech): geen berichten in de afgelopen 24 uur",
+   "NU.nl (tech): geen berichten in de afgelopen 24 uur",
+   "The Guardian (buitenland): HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
+   "The Guardian (tech): HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/technology/rss",
+   "The Guardian (wetenschap): HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/environment/climate-crisis/rss",
+   "Computable (tech): geen berichten in de afgelopen 24 uur"
+  ],
+  "telegram": true,
+  "podcast": false
  }
 ]
