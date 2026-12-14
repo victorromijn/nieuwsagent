@@ -2643,5 +2643,44 @@
   ],
   "telegram": true,
   "podcast": false
+ },
+ {
+  "datum": "2026-12-15",
+  "editie": "ochtend",
+  "titel": "Ochtendjournaal dinsdag 15 december 2026",
+  "bestand": "2026-12-15-ochtend.mp3",
+  "gemaakt": "2026-12-15T00:32:59.700474+01:00",
+  "duur_sec": 704,
+  "bytes": 5628826,
+  "omschrijving": "Ochtendjournaal: G20, Iran en AI-risico's",
+  "onderwerpen": [
+   "G20-top in Miami met Poetin per video",
+   "Iran valt Koeweit aan, tankers in Straat van Hormuz",
+   "AI-gestuurde hackgolf en Akira-ransomware",
+   "Amodei waarschuwt voor AI-risico's, Google Gemini-assistent",
+   "Nieuwe eurobiljetten met vogels en rivieren",
+   "Aardbeving in Gansu, China",
+   "Handelsakkoorden VS met India en Vietnam",
+   "EU-sanctiepakket 22 tegen Rusland",
+   "Cryptofraude Cyprus",
+   "Noord-Korea kernwapens",
+   "Stellantis stopt productie",
+   "Oracle en OpenAI-datacenter",
+   "Wall Street en chipfondsen",
+   "New York verbiedt gepersonaliseerde prijzen",
+   "Meta-storing en WhatsApp AI-agents"
+  ],
+  "woorden": 1666,
+  "tts_tekens": 10739,
+  "claude_kosten_usd": 0.119,
+  "feitencheck_aanpassingen": 4,
+  "feeds_met_problemen": [
+   "NOS (opmerkelijk): geen berichten in de afgelopen 24 uur",
+   "The Guardian (buitenland): HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
+   "The Guardian (tech): HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/technology/rss",
+   "The Guardian (wetenschap): HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/environment/climate-crisis/rss"
+  ],
+  "telegram": true,
+  "podcast": false
  }
 ]
