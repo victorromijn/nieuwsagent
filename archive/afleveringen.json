@@ -2682,5 +2682,46 @@
   ],
   "telegram": true,
   "podcast": false
+ },
+ {
+  "datum": "2026-12-15",
+  "editie": "avond",
+  "titel": "Avondjournaal dinsdag 15 december 2026",
+  "bestand": "2026-12-15-avond.mp3",
+  "gemaakt": "2026-12-15T14:05:02.753721+01:00",
+  "duur_sec": 670,
+  "bytes": 5362793,
+  "omschrijving": "Avondjournaal: Patriots, Nvidia en hacks",
+  "onderwerpen": [
+   "Patriot-raketten via NAVO",
+   "Nvidia pauzeert chipexport naar China",
+   "Cognizant koopt Ohpen",
+   "Hack bij Woolworths",
+   "Hack bij SEIN en Sainsbury's",
+   "Europese bemande ruimtevaart ESA",
+   "G20 Miami: Poetin en handelsakkoord VS-India",
+   "Tesla rijassistent EU",
+   "Meta boete Frankrijk en WhatsApp AI-agents",
+   "AstraZeneca koopt Rhythm",
+   "Stellantis stilgelegde fabrieken",
+   "Energiearmoede kabinet",
+   "Oracle en Wall Street"
+  ],
+  "woorden": 1589,
+  "tts_tekens": 10193,
+  "claude_kosten_usd": 0.1192,
+  "feitencheck_aanpassingen": 5,
+  "feeds_met_problemen": [
+   "NOS (opmerkelijk): geen berichten in de afgelopen 12 uur",
+   "NU.nl (tech): geen berichten in de afgelopen 12 uur",
+   "NU.nl (wetenschap): geen berichten in de afgelopen 12 uur",
+   "The Guardian (buitenland): HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
+   "The Guardian (tech): HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/technology/rss",
+   "The Guardian (wetenschap): HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/environment/climate-crisis/rss",
+   "Emerce (tech): HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Aemerce.nl+when%3A12h&hl=nl&gl=NL&ceid=NL:nl",
+   "Computable (tech): HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Acomputable.nl+when%3A12h&hl=nl&gl=NL&ceid=NL:nl"
+  ],
+  "telegram": true,
+  "podcast": false
  }
 ]
