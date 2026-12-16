@@ -2723,5 +2723,45 @@
   ],
   "telegram": true,
   "podcast": false
+ },
+ {
+  "datum": "2026-12-16",
+  "editie": "ochtend",
+  "titel": "Ochtendjournaal woensdag 16 december 2026",
+  "bestand": "2026-12-16-ochtend.mp3",
+  "gemaakt": "2026-12-16T02:37:01.593400+01:00",
+  "duur_sec": 733,
+  "bytes": 5862257,
+  "omschrijving": "Sabotage tegen Rusland, G20 en box 3",
+  "onderwerpen": [
+   "Nederland betrokken bij geheime sabotageacties tegen Rusland (Legoland)",
+   "G20-top in Miami: Poetin, Xi en AI-regels",
+   "Nvidia pauzeert chipexport naar China en de Match Act",
+   "Europees eigen bemand ruimtevaartprogramma",
+   "Grootste gevangenenruil Rusland en Oekraïne",
+   "Eerste Kamer stemt in met box 3 vermogenswinstbelasting",
+   "AstraZeneca koopt Rhythm, Oracle stijgt",
+   "Tesla hands-off rijassistent in EU",
+   "Volkswagen staking dreigt",
+   "Datalekken Sainsbury's en MetLife",
+   "Stellantis en Volvo Cars",
+   "Galleri kankerbloedtest, cocaïnerapport, AI en Russische werving"
+  ],
+  "woorden": 1798,
+  "tts_tekens": 11570,
+  "claude_kosten_usd": 0.1317,
+  "feitencheck_aanpassingen": 7,
+  "feeds_met_problemen": [
+   "NOS (opmerkelijk): geen berichten in de afgelopen 24 uur",
+   "NU.nl (tech): geen berichten in de afgelopen 24 uur",
+   "NU.nl (wetenschap): geen berichten in de afgelopen 24 uur",
+   "The Guardian (buitenland): HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
+   "The Guardian (tech): HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/technology/rss",
+   "The Guardian (wetenschap): HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/environment/climate-crisis/rss",
+   "Emerce (tech): HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Aemerce.nl+when%3A24h&hl=nl&gl=NL&ceid=NL:nl",
+   "Frankwatching (tech): HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Afrankwatching.com+when%3A24h&hl=nl&gl=NL&ceid=NL:nl"
+  ],
+  "telegram": true,
+  "podcast": false
  }
 ]
