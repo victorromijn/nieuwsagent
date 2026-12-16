@@ -2806,5 +2806,44 @@
   ],
   "telegram": true,
   "podcast": false
+ },
+ {
+  "datum": "2026-12-17",
+  "editie": "ochtend",
+  "titel": "Ochtendjournaal donderdag 17 december 2026",
+  "bestand": "2026-12-17-ochtend.mp3",
+  "gemaakt": "2026-12-17T00:16:34.865091+01:00",
+  "duur_sec": 766,
+  "bytes": 6132051,
+  "omschrijving": "Belastingtelefoon naar Amerikaanse cloud, AI-rechtszaken",
+  "onderwerpen": [
+   "Belastingtelefoon naar Amerikaanse clouddienst vanaf 2028",
+   "Nvidia-topman Huang en affaires, taken verschoven",
+   "Amerikaanse staten tegen AI-bedrijven, Google-schikking van 1 miljard dollar",
+   "Trump en AI-waarborgen, Jeffries en Burnham",
+   "EU-India vrijhandelsakkoord en Made in Europe-regels",
+   "Bijna gratis kinderopvang vanaf 2029",
+   "Datalek VodafoneZiggo via Frontwave",
+   "Supermarktprijzen Nederland versus buurlanden",
+   "Bod op Imperial Brands en AppLovin-bod op Criteo",
+   "Databricks-waardering en Anthropic-financiering voor Nvidia-chips",
+   "Vroege griepgolf",
+   "Onderzoek naar AI-speelgoed",
+   "Turkije mag F-35 kopen"
+  ],
+  "woorden": 1855,
+  "tts_tekens": 12014,
+  "claude_kosten_usd": 0.1433,
+  "feitencheck_aanpassingen": 4,
+  "feeds_met_problemen": [
+   "NOS (tech): geen berichten in de afgelopen 24 uur",
+   "NOS (opmerkelijk): geen berichten in de afgelopen 24 uur",
+   "NU.nl (wetenschap): geen berichten in de afgelopen 24 uur",
+   "The Guardian (buitenland): HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
+   "The Guardian (tech): HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/technology/rss",
+   "The Guardian (wetenschap): HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/environment/climate-crisis/rss"
+  ],
+  "telegram": true,
+  "podcast": false
  }
 ]
