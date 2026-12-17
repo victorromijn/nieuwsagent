@@ -2845,5 +2845,43 @@
   ],
   "telegram": true,
   "podcast": false
+ },
+ {
+  "datum": "2026-12-17",
+  "editie": "avond",
+  "titel": "Avondjournaal donderdag 17 december 2026",
+  "bestand": "2026-12-17-avond.mp3",
+  "gemaakt": "2026-12-17T17:41:06.594023+01:00",
+  "duur_sec": 737,
+  "bytes": 5894021,
+  "omschrijving": "Avondjournaal: TikTok-boete, ECB en Epstein-veto",
+  "onderwerpen": [
+   "EU-boete van 1,9 miljard euro voor TikTok",
+   "ECB verhoogt rente naar 2,75 procent",
+   "Huis draait Trumps Epstein-veto terug",
+   "Nvidia-chips naar China en Lutnick",
+   "Iran en tankers in de Straat van Hormuz",
+   "Burnhams tienjarenplan en afschaffing Hogerhuis",
+   "Staking schoonmakers in Utrecht",
+   "Rusland ronselt meisjes voor vergiftigingen",
+   "Sara Duterte afgezet",
+   "Datalekken door AI",
+   "Minder bestellingen bij Chinese webshops",
+   "Meta Muse en Google-schikking",
+   "Werkloosheid en ziekteverzuim"
+  ],
+  "woorden": 1821,
+  "tts_tekens": 11315,
+  "claude_kosten_usd": 0.1298,
+  "feitencheck_aanpassingen": 8,
+  "feeds_met_problemen": [
+   "NOS (opmerkelijk): geen berichten in de afgelopen 12 uur",
+   "NU.nl (wetenschap): geen berichten in de afgelopen 12 uur",
+   "The Guardian (buitenland): HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
+   "The Guardian (tech): HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/technology/rss",
+   "The Guardian (wetenschap): HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/environment/climate-crisis/rss"
+  ],
+  "telegram": true,
+  "podcast": false
  }
 ]
