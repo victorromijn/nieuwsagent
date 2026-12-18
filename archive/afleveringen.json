@@ -2923,5 +2923,45 @@
   ],
   "telegram": true,
   "podcast": false
+ },
+ {
+  "datum": "2026-12-18",
+  "editie": "avond",
+  "titel": "Avondjournaal vrijdag 18 december 2026",
+  "bestand": "2026-12-18-avond.mp3",
+  "gemaakt": "2026-12-18T17:40:52.471460+01:00",
+  "duur_sec": 654,
+  "bytes": 5234688,
+  "omschrijving": "Boskalis vertrekt, economie groeit, AfD-onderzoek",
+  "onderwerpen": [
+   "Boskalis verhuist hoofdkantoor naar Luxemburg",
+   "DNB verhoogt groeiraming economie",
+   "Bank of Japan verhoogt rente",
+   "Duitse Bondsraad steunt onderzoek AfD-verbod",
+   "Congres verwerpt Trumps Epstein-veto",
+   "Inkomensafhankelijke bijdrage hulp aan huis",
+   "AI-chatbots: Grok-rechtszaak, OpenAI live video, cyberaanvallen",
+   "Shell-klimaatzaak",
+   "TikTok-boete",
+   "Ticketmaster doorverkoop",
+   "Meta verliest van Ofcom",
+   "Spyware bij Politico-journalisten",
+   "Gouden aandeel Intelic",
+   "Wolters Kluwer neemt Zeno over",
+   "Rheinmetall scheepswerf VS"
+  ],
+  "woorden": 1524,
+  "tts_tekens": 9849,
+  "claude_kosten_usd": 0.1271,
+  "feitencheck_aanpassingen": 5,
+  "feeds_met_problemen": [
+   "NOS (opmerkelijk): geen berichten in de afgelopen 12 uur",
+   "NU.nl (wetenschap): geen berichten in de afgelopen 12 uur",
+   "The Guardian (buitenland): HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
+   "The Guardian (tech): HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/technology/rss",
+   "The Guardian (wetenschap): HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/environment/climate-crisis/rss"
+  ],
+  "telegram": true,
+  "podcast": false
  }
 ]
