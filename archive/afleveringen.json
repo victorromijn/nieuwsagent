@@ -2998,5 +2998,53 @@
   ],
   "telegram": true,
   "podcast": false
+ },
+ {
+  "datum": "2026-12-19",
+  "editie": "avond",
+  "titel": "Avondjournaal zaterdag 19 december 2026",
+  "bestand": "2026-12-19-avond.mp3",
+  "gemaakt": "2026-12-19T17:41:06.161156+01:00",
+  "duur_sec": 832,
+  "bytes": 6656795,
+  "omschrijving": "Avondjournaal: drones, AI-dreiging en Franse protesten",
+  "onderwerpen": [
+   "Droneaanvallen op schepen in de Zwarte Zee bij Roemenië",
+   "AI-waarschuwingen en vertrek AI-onderzoeker bij Google",
+   "Record crypto-diefstal door Noord-Koreaanse hackers",
+   "Franse protesten tegen levenskosten",
+   "Hacks bij Yotpo, Bpost, Kmart en Aldi",
+   "Amerikaanse wapendeal met Israël en druk op Zuid-Korea",
+   "Dune: Part Three geschrapt in China",
+   "Migrantenboot Lampedusa",
+   "Autobom Kyiv",
+   "Onderzoek Senaat naar Iran-oorlog",
+   "F-16-onderhoud Oekraïne",
+   "TNT-fabriek Europa",
+   "Veroordeelde militair Polymarket",
+   "Overname SFR"
+  ],
+  "woorden": 2018,
+  "tts_tekens": 13120,
+  "claude_kosten_usd": 0.1445,
+  "feitencheck_aanpassingen": 5,
+  "feeds_met_problemen": [
+   "NOS (politiek): geen berichten in de afgelopen 12 uur",
+   "NOS (economie): geen berichten in de afgelopen 12 uur",
+   "NOS (tech): geen berichten in de afgelopen 12 uur",
+   "NOS (opmerkelijk): geen berichten in de afgelopen 12 uur",
+   "NU.nl (wetenschap): geen berichten in de afgelopen 12 uur",
+   "BNR (economie): HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Abnr.nl+when%3A12h&hl=nl&gl=NL&ceid=NL:nl",
+   "BBC (tech): geen berichten in de afgelopen 12 uur",
+   "The Guardian (buitenland): HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
+   "The Guardian (tech): HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/technology/rss",
+   "The Guardian (wetenschap): HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/environment/climate-crisis/rss",
+   "The Economist (economie): HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Aeconomist.com+when%3A12h&hl=en-US&gl=US&ceid=US:en",
+   "New York Times (tech): geen berichten in de afgelopen 12 uur",
+   "Computable (tech): geen berichten in de afgelopen 12 uur",
+   "TechCrunch (tech): geen berichten in de afgelopen 12 uur"
+  ],
+  "telegram": true,
+  "podcast": false
  }
 ]
