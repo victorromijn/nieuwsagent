@@ -2963,5 +2963,40 @@
   ],
   "telegram": true,
   "podcast": false
+ },
+ {
+  "datum": "2026-12-19",
+  "editie": "ochtend",
+  "titel": "Ochtendjournaal zaterdag 19 december 2026",
+  "bestand": "2026-12-19-ochtend.mp3",
+  "gemaakt": "2026-12-19T06:40:52.423248+01:00",
+  "duur_sec": 669,
+  "bytes": 5352347,
+  "omschrijving": "Franse begroting, Krimbrug en datalekken",
+  "onderwerpen": [
+   "Franse begroting 2027 aangenomen",
+   "Krimbrug en Zwarte Zee-escalatie",
+   "Hacks en datalekken: Sportlink, KNVB, Belgische belastingdienst, TU Delft",
+   "Epstein-wet en veto-override",
+   "Japanse defensieopbouw",
+   "Cao-akkoord rijksambtenaren",
+   "Sterkere groei Nederlandse economie",
+   "Ticketmaster doorverkoop",
+   "Polymarket-fraude militair",
+   "Meta verliest zaak in VK, Lindt, Bank of Japan, chimpansee-pacemaker"
+  ],
+  "woorden": 1626,
+  "tts_tekens": 10451,
+  "claude_kosten_usd": 0.1145,
+  "feitencheck_aanpassingen": 1,
+  "feeds_met_problemen": [
+   "NOS (opmerkelijk): geen berichten in de afgelopen 24 uur",
+   "NU.nl (wetenschap): geen berichten in de afgelopen 24 uur",
+   "The Guardian (buitenland): HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
+   "The Guardian (tech): HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/technology/rss",
+   "The Guardian (wetenschap): HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/environment/climate-crisis/rss"
+  ],
+  "telegram": true,
+  "podcast": false
  }
 ]
