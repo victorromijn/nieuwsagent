@@ -3088,5 +3088,52 @@
   ],
   "telegram": true,
   "podcast": false
+ },
+ {
+  "datum": "2026-12-20",
+  "editie": "avond",
+  "titel": "Avondjournaal zondag 20 december 2026",
+  "bestand": "2026-12-20-avond.mp3",
+  "gemaakt": "2026-12-20T17:41:02.621586+01:00",
+  "duur_sec": 629,
+  "bytes": 5034276,
+  "omschrijving": "Avondjournaal: Beiroet, Tel Aviv en Chinese auto's",
+  "onderwerpen": [
+   "Hezbollah-demonstratie Beiroet met schietpartij",
+   "Israël: regering-Eisenkot en gewelddadige protesten",
+   "Krimbrug opnieuw aangevallen, Russische aanvallen",
+   "Chinese auto's in Europa",
+   "Alphabet en EU-belasting",
+   "Cyberdreiging en Bpost-hack",
+   "VS: defensiewet, chipexport en OpenAI",
+   "Aanslagplannen Frankrijk",
+   "Arrestatie Berlijn kerstmarkt",
+   "Executies Jordanië",
+   "Franse winkeliers en protesten",
+   "Air India onderdelendiefstal",
+   "Servië explosies munitiefabriek",
+   "Vance uitgejouwd",
+   "Regionaal nieuws",
+   "GTA VI verboden in Iran"
+  ],
+  "woorden": 1530,
+  "tts_tekens": 9703,
+  "claude_kosten_usd": 0.1191,
+  "feitencheck_aanpassingen": 4,
+  "feeds_met_problemen": [
+   "NOS (politiek): geen berichten in de afgelopen 12 uur",
+   "NOS (tech): geen berichten in de afgelopen 12 uur",
+   "NOS (opmerkelijk): geen berichten in de afgelopen 12 uur",
+   "NU.nl (tech): geen berichten in de afgelopen 12 uur",
+   "NU.nl (wetenschap): geen berichten in de afgelopen 12 uur",
+   "BBC (tech): geen berichten in de afgelopen 12 uur",
+   "The Guardian (buitenland): HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
+   "The Guardian (tech): HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/technology/rss",
+   "The Guardian (wetenschap): HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/environment/climate-crisis/rss",
+   "New York Times (tech): geen berichten in de afgelopen 12 uur",
+   "Computable (tech): geen berichten in de afgelopen 12 uur"
+  ],
+  "telegram": true,
+  "podcast": false
  }
 ]
