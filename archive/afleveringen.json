@@ -3046,5 +3046,47 @@
   ],
   "telegram": true,
   "podcast": false
+ },
+ {
+  "datum": "2026-12-20",
+  "editie": "ochtend",
+  "titel": "Ochtendjournaal zondag 20 december 2026",
+  "bestand": "2026-12-20-ochtend.mp3",
+  "gemaakt": "2026-12-20T06:41:14.477524+01:00",
+  "duur_sec": 705,
+  "bytes": 5644707,
+  "omschrijving": "Protesten, sabotage en AI-dreiging",
+  "onderwerpen": [
+   "Franse protesten tegen bezuinigingen en levenskosten",
+   "Grootste protest in Israël tegen regering-Eisenkot",
+   "Explosie munitiefabriek Servië en Russische sabotageverdenking, TNT-tekort Europa",
+   "AI-waarschuwingen en ontwrichtende cyberaanvallen",
+   "Cyberaanvallen Australië",
+   "Overname SFR door Franse telecomtrio",
+   "Licht vuurwerk en vuurwerkverbod",
+   "Executies in Jordanië",
+   "Record crypto-diefstal door Noord-Korea",
+   "Hacks bij Bpost en Yotpo",
+   "Amerikaanse Senaat onderzoekt Iran-oorlog en autoverbod China",
+   "Draagmoederschap en F-16-onderhoud",
+   "Boskalis vertrekt uit Nederland"
+  ],
+  "woorden": 1640,
+  "tts_tekens": 10631,
+  "claude_kosten_usd": 0.1358,
+  "feitencheck_aanpassingen": 6,
+  "feeds_met_problemen": [
+   "NOS (politiek): geen berichten in de afgelopen 24 uur",
+   "NOS (economie): geen berichten in de afgelopen 24 uur",
+   "NOS (tech): geen berichten in de afgelopen 24 uur",
+   "NU.nl (wetenschap): geen berichten in de afgelopen 24 uur",
+   "The Guardian (buitenland): HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
+   "The Guardian (tech): HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/technology/rss",
+   "The Guardian (wetenschap): HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/environment/climate-crisis/rss",
+   "New York Times (tech): geen berichten in de afgelopen 24 uur",
+   "Computable (tech): geen berichten in de afgelopen 24 uur"
+  ],
+  "telegram": true,
+  "podcast": false
  }
 ]
