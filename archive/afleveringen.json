@@ -3184,5 +3184,46 @@
   ],
   "telegram": true,
   "podcast": false
+ },
+ {
+  "datum": "2026-12-21",
+  "editie": "avond",
+  "titel": "Avondjournaal maandag 21 december 2026",
+  "bestand": "2026-12-21-avond.mp3",
+  "gemaakt": "2026-12-21T14:36:02.651828+01:00",
+  "duur_sec": 699,
+  "bytes": 5589954,
+  "omschrijving": "Avondjournaal: hack cadeaukaarten, chipstrijd en Franse winkels",
+  "onderwerpen": [
+   "Hack Intersolve en cadeaukaarten",
+   "Cyberaanval Eurostar",
+   "Senaat, AI-chips en Chinese dreiging",
+   "Verbod relaties senatoren en medewerkers",
+   "Franse winkeliers en protesten",
+   "EU-impasse autoregels en Made in Europe",
+   "Europese grondstoffen en zinkfabriek Budel",
+   "Ondernemersklimaat Nederland",
+   "OpenAI-experiment stopgezet",
+   "Argenta cyberaanval",
+   "Imperial Brands overnamebod",
+   "Polen en Russische brandstichting",
+   "Luxe-aandelen en Kering",
+   "Nederlandse economie en consumentenvertrouwen"
+  ],
+  "woorden": 1640,
+  "tts_tekens": 10746,
+  "claude_kosten_usd": 0.1186,
+  "feitencheck_aanpassingen": 5,
+  "feeds_met_problemen": [
+   "NOS (tech): geen berichten in de afgelopen 12 uur",
+   "NOS (opmerkelijk): geen berichten in de afgelopen 12 uur",
+   "NU.nl (wetenschap): geen berichten in de afgelopen 12 uur",
+   "The Guardian (buitenland): HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
+   "The Guardian (tech): HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/technology/rss",
+   "The Guardian (wetenschap): HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/environment/climate-crisis/rss",
+   "TechCrunch (tech): geen berichten in de afgelopen 12 uur"
+  ],
+  "telegram": true,
+  "podcast": false
  }
 ]
