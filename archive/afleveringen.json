@@ -3356,5 +3356,48 @@
   ],
   "telegram": true,
   "podcast": false
+ },
+ {
+  "datum": "2026-12-23",
+  "editie": "avond",
+  "titel": "Avondjournaal woensdag 23 december 2026",
+  "bestand": "2026-12-23-avond.mp3",
+  "gemaakt": "2026-12-23T17:41:11.920118+01:00",
+  "duur_sec": 753,
+  "bytes": 6024423,
+  "omschrijving": "Finse drone, Nvidia-chips en kerstbestand",
+  "onderwerpen": [
+   "Finse luchtmacht schiet vermoedelijke drone neer",
+   "Nvidia-chips gevonden in Iraanse drones",
+   "Trump twijfelt over MATCH Act, China dreigt met aardmetalenverbod",
+   "Russische aanvallen op Oekraïne voor het kerstbestand",
+   "Trump en Eisenkot: geen directe aanval op Iran, Syrië-dialoog",
+   "Euro verliest tegenover de dollar",
+   "Italië wil btw van Spotify en TikTok",
+   "Jimmy Lai opgenomen in ziekenhuis",
+   "Spanje boycot Songfestival",
+   "Soskic voorgedragen als Servische premier",
+   "Oekraïense FP-7 ballistische raket",
+   "Meta-smartbrillen mogelijk verboden in Nederland",
+   "Cadeaukaarten verlengd na Intersolve-hack",
+   "ING verwacht krimp horeca in 2027",
+   "Tesla aangeklaagd na dodelijk ongeluk"
+  ],
+  "woorden": 1819,
+  "tts_tekens": 11493,
+  "claude_kosten_usd": 0.145,
+  "feitencheck_aanpassingen": 4,
+  "feeds_met_problemen": [
+   "NOS (politiek): geen berichten in de afgelopen 12 uur",
+   "NOS (economie): geen berichten in de afgelopen 12 uur",
+   "NOS (tech): geen berichten in de afgelopen 12 uur",
+   "NOS (opmerkelijk): geen berichten in de afgelopen 12 uur",
+   "NU.nl (wetenschap): geen berichten in de afgelopen 12 uur",
+   "The Guardian (buitenland): HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
+   "The Guardian (tech): HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/technology/rss",
+   "The Guardian (wetenschap): HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/environment/climate-crisis/rss"
+  ],
+  "telegram": true,
+  "podcast": false
  }
 ]
