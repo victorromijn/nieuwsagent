@@ -3438,5 +3438,44 @@
   ],
   "telegram": true,
   "podcast": false
+ },
+ {
+  "datum": "2026-12-24",
+  "editie": "avond",
+  "titel": "Avondjournaal donderdag 24 december 2026",
+  "bestand": "2026-12-24-avond.mp3",
+  "gemaakt": "2026-12-24T13:50:41.722492+01:00",
+  "duur_sec": 663,
+  "bytes": 5304699,
+  "omschrijving": "Meta-brilverbod, Starlink en kerstbestand",
+  "onderwerpen": [
+   "Rechter verbiedt verkoop Meta-camerabrillen in Nederland",
+   "SpaceX erkent beperken Starlink in Oekraïne vanwege drones",
+   "VS en China verlengen handelspauze met zes maanden",
+   "Kerstbestand Rusland-Oekraïne houdt stand, Europa wil verlenging",
+   "Singapore vervolgt Megaspeed om AI-chipsmokkel en witwassen",
+   "Imperial Brands bereid overnamebod van 30 miljard pond te steunen",
+   "Nederlandse economie groeit 0,7 procent in derde kwartaal",
+   "Kort: nieuw vitamine K-advies voor pasgeborenen",
+   "Kort: corruptiezuivering in China, burgemeester Chongqing weg",
+   "Kort: Catherine Pollard waarnemend VN-chef",
+   "Kort: Nissan en Toyota in gesprek",
+   "Kort: Ebola nadert Kinshasa en vervroegde Franse verkiezingen",
+   "Regionaal: stroomstoring Houten, opvang statushouders, vuurwerkshow Leusden"
+  ],
+  "woorden": 1628,
+  "tts_tekens": 10203,
+  "claude_kosten_usd": 0.1579,
+  "feitencheck_aanpassingen": 3,
+  "feeds_met_problemen": [
+   "NOS (politiek): geen berichten in de afgelopen 12 uur",
+   "NU.nl (wetenschap): geen berichten in de afgelopen 12 uur",
+   "The Guardian (buitenland): HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
+   "The Guardian (tech): HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/technology/rss",
+   "The Guardian (wetenschap): HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/environment/climate-crisis/rss",
+   "TechCrunch (tech): geen berichten in de afgelopen 12 uur"
+  ],
+  "telegram": true,
+  "podcast": false
  }
 ]
