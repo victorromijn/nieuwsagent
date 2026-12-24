@@ -3399,5 +3399,44 @@
   ],
   "telegram": true,
   "podcast": false
+ },
+ {
+  "datum": "2026-12-24",
+  "editie": "ochtend",
+  "titel": "Ochtendjournaal donderdag 24 december 2026",
+  "bestand": "2026-12-24-ochtend.mp3",
+  "gemaakt": "2026-12-24T06:40:57.279863+01:00",
+  "duur_sec": 613,
+  "bytes": 4907848,
+  "omschrijving": "Handelspauze, Franse verkiezingen en een supermaan",
+  "onderwerpen": [
+   "VS en China verlengen handelspauze tot 10 juli 2027",
+   "Frankrijk vervroegt presidentsverkiezingen",
+   "China overweegt breder exportverbod op zeldzame aardmetalen",
+   "Italië wil btw van Spotify en TikTok",
+   "Soskic voorgedragen als Servische premier",
+   "Kerstbestand Oekraïne-Rusland",
+   "Horeca duurder en krimpend volgens ING",
+   "Wall Street-buybacks",
+   "Starlink-beperkingen Oekraïne",
+   "Nvidia-chips in Iraanse drones",
+   "Spanje boycot Songfestival",
+   "Anthropic-AI-agenten en veiligheidscontroles",
+   "Cadeaukaarten verlengd na cyberincident",
+   "Toyota en Nissan in gesprek"
+  ],
+  "woorden": 1449,
+  "tts_tekens": 9367,
+  "claude_kosten_usd": 0.1216,
+  "feitencheck_aanpassingen": 4,
+  "feeds_met_problemen": [
+   "NOS (tech): geen berichten in de afgelopen 24 uur",
+   "NU.nl (wetenschap): geen berichten in de afgelopen 24 uur",
+   "The Guardian (buitenland): HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
+   "The Guardian (tech): HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/technology/rss",
+   "The Guardian (wetenschap): HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/environment/climate-crisis/rss"
+  ],
+  "telegram": true,
+  "podcast": false
  }
 ]
