@@ -3477,5 +3477,44 @@
   ],
   "telegram": true,
   "podcast": false
+ },
+ {
+  "datum": "2026-12-25",
+  "editie": "ochtend",
+  "titel": "Ochtendjournaal vrijdag 25 december 2026",
+  "bestand": "2026-12-25-ochtend.mp3",
+  "gemaakt": "2026-12-25T06:41:03.306969+01:00",
+  "duur_sec": 595,
+  "bytes": 4762396,
+  "omschrijving": "Ochtendjournaal: Meta-bril verboden, ASML onder druk",
+  "onderwerpen": [
+   "Rechter verbiedt verkoop Meta-camerabrillen",
+   "Trump tekent chipwetten, ASML geraakt",
+   "Amerikaanse Farm Bill en Europese kaasnamen",
+   "China, Japan en de Ryukyu-eilanden",
+   "Trump overweegt militair optreden Cuba",
+   "Syrische topmilitair ter dood veroordeeld",
+   "Japanse begroting en uitgavenpakket",
+   "Nissan en Toyota in gesprek",
+   "Imperial Brands overnamebod",
+   "Dwangsommen IND",
+   "Megaspeed chipsmokkel Singapore",
+   "Toyota hybrides 2027"
+  ],
+  "woorden": 1427,
+  "tts_tekens": 9190,
+  "claude_kosten_usd": 0.1131,
+  "feitencheck_aanpassingen": 2,
+  "feeds_met_problemen": [
+   "NOS (politiek): geen berichten in de afgelopen 24 uur",
+   "NOS (opmerkelijk): geen berichten in de afgelopen 24 uur",
+   "FD (economie): HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Afd.nl+when%3A24h&hl=nl&gl=NL&ceid=NL:nl",
+   "The Guardian (buitenland): HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
+   "The Guardian (tech): HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/technology/rss",
+   "The Guardian (wetenschap): HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/environment/climate-crisis/rss",
+   "Financial Times (economie): HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Aft.com+when%3A24h&hl=en-US&gl=US&ceid=US:en"
+  ],
+  "telegram": true,
+  "podcast": false
  }
 ]
