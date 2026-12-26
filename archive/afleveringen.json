@@ -3601,5 +3601,50 @@
   ],
   "telegram": true,
   "podcast": false
+ },
+ {
+  "datum": "2026-12-26",
+  "editie": "avond",
+  "titel": "Avondjournaal zaterdag 26 december 2026",
+  "bestand": "2026-12-26-avond.mp3",
+  "gemaakt": "2026-12-26T17:41:18.648930+01:00",
+  "duur_sec": 731,
+  "bytes": 5844701,
+  "omschrijving": "Avondjournaal: Kyiv, Cuba, Finland en AI-banen",
+  "onderwerpen": [
+   "Russische aanvallen op Kyiv na kerstbestand",
+   "Spanningen rond Cuba",
+   "Finland en Russische luchtruimschending",
+   "Verbod op Meta-slimme brillen in Nederland",
+   "AI en techbanen in Silicon Valley",
+   "Terugkeer Hasina naar Bangladesh",
+   "Irak op hoogste alert en Riyad",
+   "Vapen en hulpzoekende jongeren",
+   "Cyberaanvallen HelloFresh, Nexi en Zuid-Korea",
+   "OK en kantoorverplichting",
+   "Gokbedrijven en Premier League",
+   "Japan en Amerikaanse troepen",
+   "Chinese AI-datacenters",
+   "Regionaal Houten en Sluis"
+  ],
+  "woorden": 1750,
+  "tts_tekens": 11308,
+  "claude_kosten_usd": 0.1188,
+  "feitencheck_aanpassingen": 5,
+  "feeds_met_problemen": [
+   "NOS (politiek): geen berichten in de afgelopen 12 uur",
+   "NOS (economie): geen berichten in de afgelopen 12 uur",
+   "NOS (tech): geen berichten in de afgelopen 12 uur",
+   "NOS (opmerkelijk): geen berichten in de afgelopen 12 uur",
+   "NU.nl (wetenschap): geen berichten in de afgelopen 12 uur",
+   "BBC (tech): geen berichten in de afgelopen 12 uur",
+   "The Guardian (buitenland): HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
+   "The Guardian (tech): HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/technology/rss",
+   "The Guardian (wetenschap): HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/environment/climate-crisis/rss",
+   "Emerce (tech): geen berichten in de afgelopen 12 uur",
+   "Computable (tech): geen berichten in de afgelopen 12 uur"
+  ],
+  "telegram": true,
+  "podcast": false
  }
 ]
