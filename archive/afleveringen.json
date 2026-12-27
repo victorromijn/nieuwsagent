@@ -3646,5 +3646,48 @@
   ],
   "telegram": true,
   "podcast": false
+ },
+ {
+  "datum": "2026-12-27",
+  "editie": "ochtend",
+  "titel": "Ochtendjournaal zondag 27 december 2026",
+  "bestand": "2026-12-27-ochtend.mp3",
+  "gemaakt": "2026-12-27T06:40:48.689791+01:00",
+  "duur_sec": 652,
+  "bytes": 5213582,
+  "omschrijving": "Hezbollah-commandant gedood, Kyiv geraakt",
+  "onderwerpen": [
+   "Israëlische aanval op Hezbollah-stafchef bij Beiroet",
+   "Russische aanval op Kyiv na kerstbestand",
+   "Protesten en rellen in Tel Aviv",
+   "Amerikaanse militaire bewegingen rond Cuba",
+   "Britse sponsorverbod voor ongelicentieerde gokbedrijven",
+   "AI en banen van techwerkers in Silicon Valley",
+   "Japan betaalt meer voor Amerikaanse troepen",
+   "Pakistan sluit Al Jazeera-kantoor",
+   "Irak op hoogste alert na dreiging Kataib Hezbollah",
+   "Presidentsverkiezingen Servië",
+   "Coinbase-hack en Noord-Koreaanse crypto-aanvallen",
+   "Russische luchtruimschendingen Finland en Polen",
+   "Verdrukking bij kerstuitdeling in Nigeria",
+   "Hongarije na Orbán"
+  ],
+  "woorden": 1575,
+  "tts_tekens": 10016,
+  "claude_kosten_usd": 0.1259,
+  "feitencheck_aanpassingen": 3,
+  "feeds_met_problemen": [
+   "NOS (politiek): geen berichten in de afgelopen 24 uur",
+   "NOS (economie): geen berichten in de afgelopen 24 uur",
+   "NOS (tech): geen berichten in de afgelopen 24 uur",
+   "NU.nl (wetenschap): geen berichten in de afgelopen 24 uur",
+   "BBC (tech): geen berichten in de afgelopen 24 uur",
+   "The Guardian (buitenland): HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
+   "The Guardian (tech): HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/technology/rss",
+   "The Guardian (wetenschap): HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/environment/climate-crisis/rss",
+   "Emerce (tech): geen berichten in de afgelopen 24 uur"
+  ],
+  "telegram": true,
+  "podcast": false
  }
 ]
