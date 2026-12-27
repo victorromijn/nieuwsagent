@@ -3689,5 +3689,49 @@
   ],
   "telegram": true,
   "podcast": false
+ },
+ {
+  "datum": "2026-12-27",
+  "editie": "avond",
+  "titel": "Avondjournaal zondag 27 december 2026",
+  "bestand": "2026-12-27-avond.mp3",
+  "gemaakt": "2026-12-27T13:10:02.286249+01:00",
+  "duur_sec": 646,
+  "bytes": 5170322,
+  "omschrijving": "Avondjournaal: Servië kiest, Israël en Libanon",
+  "onderwerpen": [
+   "Presidentsverkiezingen Servië en explosies Prva Iskra",
+   "Israël doodt Hezbollah-stafchef en nieuwe aanvallen",
+   "Rellen in Tel Aviv na protest tegen regering Eisenkot",
+   "Coinbase-hack en AI-hack Chinese betaalbedrijven",
+   "VS-tankvliegtuigen naar Florida en spanning rond Cuba",
+   "Zorgverzekeraars en recordaantal overstappers",
+   "Veranderingen in 2027 voor ondernemers en zzp'ers",
+   "Recordexport stroom",
+   "China houdt handelsonderzoek geheim",
+   "Verdrukking bij concert in Kameroen",
+   "Rusland, Oekraïne en drone boven Polen",
+   "Noord-Koreaanse wapenleveranties",
+   "Cyberaanval Electrolux"
+  ],
+  "woorden": 1540,
+  "tts_tekens": 9877,
+  "claude_kosten_usd": 0.125,
+  "feitencheck_aanpassingen": 4,
+  "feeds_met_problemen": [
+   "NOS (tech): geen berichten in de afgelopen 12 uur",
+   "NU.nl (wetenschap): geen berichten in de afgelopen 12 uur",
+   "BBC (tech): geen berichten in de afgelopen 12 uur",
+   "The Guardian (buitenland): HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
+   "The Guardian (tech): HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/technology/rss",
+   "The Guardian (wetenschap): HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/environment/climate-crisis/rss",
+   "New York Times (tech): geen berichten in de afgelopen 12 uur",
+   "Emerce (tech): geen berichten in de afgelopen 12 uur",
+   "Computable (tech): geen berichten in de afgelopen 12 uur",
+   "TechCrunch (tech): geen berichten in de afgelopen 12 uur",
+   "Lokaal Houten (regionaal): HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Houten+when%3A12h&hl=nl&gl=NL&ceid=NL:nl"
+  ],
+  "telegram": true,
+  "podcast": false
  }
 ]
