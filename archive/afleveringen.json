@@ -3778,5 +3778,42 @@
   ],
   "telegram": true,
   "podcast": false
+ },
+ {
+  "datum": "2026-12-28",
+  "editie": "avond",
+  "titel": "Avondjournaal maandag 28 december 2026",
+  "bestand": "2026-12-28-avond.mp3",
+  "gemaakt": "2026-12-28T15:53:39.960914+01:00",
+  "duur_sec": 746,
+  "bytes": 5971968,
+  "omschrijving": "VS valt Cuba aan, chipregels en duurdere import",
+  "onderwerpen": [
+   "Amerikaanse aanval op Cuba en internationale reacties",
+   "Amerikaanse AI-chipwet voor China en chipsmokkelzaak Megaspeed in Singapore",
+   "Stijgende Chinese importprijzen en waterbelasting voor de voedingsindustrie",
+   "Instorting appartementencomplex in Leverkusen",
+   "Studentenbeweging wint presidentsverkiezing in Servië",
+   "Oud-premier Hasina geweigerd bij terugkeer naar Bangladesh",
+   "Russische aanvallen op Oekraïne voor geplande wapenstilstand",
+   "Japan: executies en aftreden onderwijsminister",
+   "Italiaanse fooienpot en Japanse whisky",
+   "Regionaal: Houten en Zeeuwse gemeenten"
+  ],
+  "woorden": 1812,
+  "tts_tekens": 11610,
+  "claude_kosten_usd": 0.1537,
+  "feitencheck_aanpassingen": 7,
+  "feeds_met_problemen": [
+   "NOS (politiek): geen berichten in de afgelopen 12 uur",
+   "NOS (tech): geen berichten in de afgelopen 12 uur",
+   "NOS (opmerkelijk): geen berichten in de afgelopen 12 uur",
+   "NU.nl (wetenschap): geen berichten in de afgelopen 12 uur",
+   "The Guardian (buitenland): HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
+   "The Guardian (tech): HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/technology/rss",
+   "The Guardian (wetenschap): HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/environment/climate-crisis/rss"
+  ],
+  "telegram": true,
+  "podcast": false
  }
 ]
