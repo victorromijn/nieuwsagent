@@ -3815,5 +3815,44 @@
   ],
   "telegram": true,
   "podcast": false
+ },
+ {
+  "datum": "2026-12-29",
+  "editie": "ochtend",
+  "titel": "Ochtendjournaal dinsdag 29 december 2026",
+  "bestand": "2026-12-29-ochtend.mp3",
+  "gemaakt": "2026-12-29T01:49:13.748699+01:00",
+  "duur_sec": 620,
+  "bytes": 4961763,
+  "omschrijving": "Cuba, cyberincidenten bij banken en chipregels",
+  "onderwerpen": [
+   "Amerikaanse aanvallen op Cuba en VN-spoedzitting",
+   "Ayvens Bank sluit inloggen af na verhoogde cyberactiviteit",
+   "Beveiligingsincident bij BNG Bank en uitkeringen gemeenten",
+   "Singapore vervolgt chipsmokkel, Trump tekent AI-chipwet niet",
+   "Russische raket in Fins luchtruim, Poetin noemt het technische fout",
+   "Dreigende Russische aanvallen op Oekraïne voor wapenstilstand",
+   "Duurdere Chinese importproducten en waterbelasting",
+   "Harry Potter-serie kijkcijferrecord",
+   "Overheden en AI-expertise",
+   "Jongeren en baankansen door AI",
+   "Chinese banken en cybersecurity",
+   "Wetenschappelijke sites offline door cyberincident"
+  ],
+  "woorden": 1434,
+  "tts_tekens": 9413,
+  "claude_kosten_usd": 0.1242,
+  "feitencheck_aanpassingen": 6,
+  "feeds_met_problemen": [
+   "NOS (politiek): geen berichten in de afgelopen 24 uur",
+   "NOS (tech): geen berichten in de afgelopen 24 uur",
+   "NOS (opmerkelijk): geen berichten in de afgelopen 24 uur",
+   "NU.nl (wetenschap): geen berichten in de afgelopen 24 uur",
+   "The Guardian (buitenland): HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
+   "The Guardian (tech): HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/technology/rss",
+   "The Guardian (wetenschap): HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/environment/climate-crisis/rss"
+  ],
+  "telegram": true,
+  "podcast": false
  }
 ]
