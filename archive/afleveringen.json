@@ -3892,5 +3892,44 @@
   ],
   "telegram": true,
   "podcast": false
+ },
+ {
+  "datum": "2026-12-30",
+  "editie": "avond",
+  "titel": "Avondjournaal woensdag 30 december 2026",
+  "bestand": "2026-12-30-avond.mp3",
+  "gemaakt": "2026-12-30T14:13:41.677840+01:00",
+  "duur_sec": 746,
+  "bytes": 5964655,
+  "omschrijving": "Avondjournaal: gevangenenruil, bossenwet en Google-hack",
+  "onderwerpen": [
+   "Gevangenenruil Rusland en Oekraïne en aanvallen voor het nieuwjaarsbestand",
+   "Poetin wil doorvechten, Europa zoekt plek aan onderhandelingstafel",
+   "EU-bossenwet EUDR gaat in",
+   "Raad van State over CO2-opslag Aramis",
+   "AI op de werkvloer",
+   "Hacks: Google, Efteling, Franse parlement en Europese banken",
+   "Mijnwerkers bevrijd in Kryvy Rih",
+   "Turkije en de S-400",
+   "ASML-order van SK hynix",
+   "Stellantis verkoopt batterijbelang",
+   "Britse huizenprijzen",
+   "Meta laat beroep vallen, Tesla en Musk",
+   "Vreugdevuren vervroegd"
+  ],
+  "woorden": 1808,
+  "tts_tekens": 11401,
+  "claude_kosten_usd": 0.1281,
+  "feitencheck_aanpassingen": 6,
+  "feeds_met_problemen": [
+   "NOS (politiek): geen berichten in de afgelopen 12 uur",
+   "NU.nl (wetenschap): geen berichten in de afgelopen 12 uur",
+   "The Guardian (buitenland): HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
+   "The Guardian (tech): HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/technology/rss",
+   "The Guardian (wetenschap): HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/environment/climate-crisis/rss",
+   "TechCrunch (tech): geen berichten in de afgelopen 12 uur"
+  ],
+  "telegram": true,
+  "podcast": false
  }
 ]
