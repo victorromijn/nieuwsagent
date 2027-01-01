@@ -3981,5 +3981,47 @@
   ],
   "telegram": true,
   "podcast": false
+ },
+ {
+  "datum": "2027-01-01",
+  "editie": "ochtend",
+  "titel": "Ochtendjournaal vrijdag 1 januari 2027",
+  "bestand": "2027-01-01-ochtend.mp3",
+  "gemaakt": "2027-01-01T06:41:03.487036+01:00",
+  "duur_sec": 614,
+  "bytes": 4914532,
+  "omschrijving": "Handelsoorlog, Iran, hackers en banken",
+  "onderwerpen": [
+   "Trump verhoogt importheffing op Canadese auto's naar 35 procent",
+   "Olieprijs stijgt door mogelijke nieuwe Amerikaanse aanvallen op Iran",
+   "Hack bij Ubeeo, ShinyHunters eist losgeld",
+   "Nederlandse banken beperken dienstverlening door cyberdreiging",
+   "Amerikaanse importheffing op koper",
+   "EU-importverbod op Russisch lng",
+   "AEX sluit sterk beursjaar af",
+   "Woolworths verliest omzet door hack",
+   "Verbod op Chinese auto's in de VS",
+   "Meta-camerabrillen verbod in Nederland",
+   "AI en banen, Hongarije, Virginia, Anthropic, lawine in Kashmir"
+  ],
+  "woorden": 1443,
+  "tts_tekens": 9214,
+  "claude_kosten_usd": 0.1234,
+  "feitencheck_aanpassingen": 2,
+  "feeds_met_problemen": [
+   "NOS (politiek): geen berichten in de afgelopen 24 uur",
+   "NOS (opmerkelijk): geen berichten in de afgelopen 24 uur",
+   "NU.nl (wetenschap): geen berichten in de afgelopen 24 uur",
+   "FD (economie): HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Afd.nl+when%3A24h&hl=nl&gl=NL&ceid=NL:nl",
+   "BNR (economie): HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Abnr.nl+when%3A24h&hl=nl&gl=NL&ceid=NL:nl",
+   "The Guardian (buitenland): HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
+   "The Guardian (tech): HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/technology/rss",
+   "The Guardian (wetenschap): HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/environment/climate-crisis/rss",
+   "Emerce (tech): geen berichten in de afgelopen 24 uur",
+   "Frankwatching (tech): HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Afrankwatching.com+when%3A24h&hl=nl&gl=NL&ceid=NL:nl",
+   "West-Zeeuws-Vlaanderen (regionaal): HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Oostburg+OR+Sluis+OR+Cadzand+OR+Breskens+OR+%22Zeeuws-Vlaanderen%22+when%3A24h&hl=nl&gl=NL&ceid=NL:nl"
+  ],
+  "telegram": true,
+  "podcast": false
  }
 ]
