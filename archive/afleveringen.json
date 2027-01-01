@@ -4023,5 +4023,50 @@
   ],
   "telegram": true,
   "podcast": false
+ },
+ {
+  "datum": "2027-01-01",
+  "editie": "avond",
+  "titel": "Avondjournaal vrijdag 1 januari 2027",
+  "bestand": "2027-01-01-avond.mp3",
+  "gemaakt": "2027-01-01T14:59:17.183765+01:00",
+  "duur_sec": 740,
+  "bytes": 5917632,
+  "omschrijving": "Avondjournaal: vuurwerkverbod, cyberdreiging en Cuba",
+  "onderwerpen": [
+   "Jaarwisseling met vuurwerkverbod: minder incidenten, meer arrestaties",
+   "Rabobank en NIBC beperken diensten door cyberdreiging",
+   "Hack bij Ubeeo treft ook de politie",
+   "Lawine in Indiaas Kashmir",
+   "Israëlische aanvallen op Gaza",
+   "Cuba na Amerikaanse aanval",
+   "Brits rookverbod voor generaties",
+   "Amerikaanse heffing op Canadese auto's",
+   "Verbod op Chinese auto's in de VS",
+   "Iran regionale gesprekken",
+   "Nieuwjaarswapenstilstand Rusland en Oekraïne",
+   "Storm Eric",
+   "Britse energierekening",
+   "Doodstraffen Californië",
+   "AI-regels New York en China"
+  ],
+  "woorden": 1741,
+  "tts_tekens": 11294,
+  "claude_kosten_usd": 0.1404,
+  "feitencheck_aanpassingen": 4,
+  "feeds_met_problemen": [
+   "NOS (politiek): geen berichten in de afgelopen 12 uur",
+   "NOS (tech): geen berichten in de afgelopen 12 uur",
+   "NOS (opmerkelijk): geen berichten in de afgelopen 12 uur",
+   "NU.nl (wetenschap): geen berichten in de afgelopen 12 uur",
+   "BBC (tech): geen berichten in de afgelopen 12 uur",
+   "The Guardian (buitenland): HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
+   "The Guardian (tech): HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/technology/rss",
+   "The Guardian (wetenschap): HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/environment/climate-crisis/rss",
+   "Emerce (tech): geen berichten in de afgelopen 12 uur",
+   "TechCrunch (tech): geen berichten in de afgelopen 12 uur"
+  ],
+  "telegram": true,
+  "podcast": false
  }
 ]
