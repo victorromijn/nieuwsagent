@@ -4068,5 +4068,48 @@
   ],
   "telegram": true,
   "podcast": false
+ },
+ {
+  "datum": "2027-01-02",
+  "editie": "avond",
+  "titel": "Avondjournaal zaterdag 2 januari 2027",
+  "bestand": "2027-01-02-avond.mp3",
+  "gemaakt": "2027-01-02T13:40:28.247836+01:00",
+  "duur_sec": 534,
+  "bytes": 4274217,
+  "omschrijving": "Avondjournaal: nieuwe aanvallen op Iran en economische zorgen",
+  "onderwerpen": [
+   "Nieuwe VS-Israëlische aanvallen op Iran en tegenaanvallen",
+   "Economische gevolgen van de Iranoorlog: energie, luchtvaart, recessierisico",
+   "Vakbonden en cao-afspraken over AI",
+   "Democraten willen Trumps militaire macht beperken, afzettingsprocedure",
+   "Cyberaanval Litouwen en waarschuwing voor meer cyberaanvallen",
+   "Elektrische auto populairste aandrijving, Chinese merken groeien",
+   "Kloof met Westerse bondgenoten door Iranaanvallen",
+   "Google verhoogt Pixel-prijzen",
+   "Winkeldiefstallen Rusland verzesvoudigd",
+   "Canadese oliepijpleiding",
+   "Tanken wordt duurder"
+  ],
+  "woorden": 1255,
+  "tts_tekens": 7961,
+  "claude_kosten_usd": 0.0907,
+  "feitencheck_aanpassingen": 6,
+  "feeds_met_problemen": [
+   "NOS (politiek): geen berichten in de afgelopen 12 uur",
+   "NOS (tech): geen berichten in de afgelopen 12 uur",
+   "NOS (opmerkelijk): geen berichten in de afgelopen 12 uur",
+   "NU.nl (tech): geen berichten in de afgelopen 12 uur",
+   "NU.nl (wetenschap): geen berichten in de afgelopen 12 uur",
+   "BBC (tech): geen berichten in de afgelopen 12 uur",
+   "The Guardian (buitenland): HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
+   "The Guardian (tech): HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/technology/rss",
+   "The Guardian (wetenschap): HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/environment/climate-crisis/rss",
+   "New York Times (tech): geen berichten in de afgelopen 12 uur",
+   "Computable (tech): geen berichten in de afgelopen 12 uur",
+   "TechCrunch (tech): geen berichten in de afgelopen 12 uur"
+  ],
+  "telegram": true,
+  "podcast": false
  }
 ]
